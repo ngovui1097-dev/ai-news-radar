@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:00:27.355332Z",
+  "generated_at": "2026-12-11T12:36:32.436408Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -116,15 +116,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8918,
-      "importance": 0.8918,
-      "importance_score": 0.8918,
+      "score": 0.886,
+      "importance": 0.886,
+      "importance_score": 0.886,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8654,
+        "recency": 0.8335,
         "story_heat": 0.5
       },
       "category": "official",
@@ -152,30 +152,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
-      "story_id": "story_b5d0b1b9d5ef",
-      "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "primary_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "story_id": "story_e17dc7edc6cd",
+      "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "primary_url": "https://huggingface.co/blog/hf-s3ream",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-          "title_zh": "Nemotron 模型背后的开放数据",
-          "title_en": "The Open Data Behind Nemotron Models",
-          "title_original": "The Open Data Behind Nemotron Models",
+          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+          "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "url": "https://huggingface.co/blog/hf-s3ream",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T19:15:09Z",
+          "published_at": "2026-12-11T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -186,33 +186,33 @@
       ],
       "items": [
         {
-          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-          "title_zh": "Nemotron 模型背后的开放数据",
-          "title_en": "The Open Data Behind Nemotron Models",
-          "title_original": "The Open Data Behind Nemotron Models",
+          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+          "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+          "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "url": "https://huggingface.co/blog/hf-s3ream",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T19:15:09Z",
+          "published_at": "2026-12-11T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8255,
-      "importance": 0.8255,
-      "importance_score": 0.8255,
+      "score": 0.83,
+      "importance": 0.83,
+      "importance_score": 0.83,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8081,
+        "recency": 0.8335,
         "story_heat": 0.0
       },
       "category": "official",
@@ -221,17 +221,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T19:15:09Z",
-      "latest_at": "2026-12-10T19:15:09Z",
+      "earliest_at": "2026-12-11T00:00:00Z",
+      "latest_at": "2026-12-11T00:00:00Z",
       "primary_item": {
-        "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-        "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
-        "title_zh": "Nemotron 模型背后的开放数据",
-        "title_en": "The Open Data Behind Nemotron Models",
-        "title_original": "The Open Data Behind Nemotron Models",
+        "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
+        "title": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "title_zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制",
+        "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "title_original": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "url": "https://huggingface.co/blog/hf-s3ream",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
@@ -239,7 +239,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -291,15 +291,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8181,
-      "importance": 0.8181,
-      "importance_score": 0.8181,
+      "score": 0.8127,
+      "importance": 0.8127,
+      "importance_score": 0.8127,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8119,
+        "recency": 0.7819,
         "story_heat": 0.0
       },
       "category": "official",
@@ -326,7 +326,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -378,15 +378,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8154,
-      "importance": 0.8154,
-      "importance_score": 0.8154,
+      "score": 0.8098,
+      "importance": 0.8098,
+      "importance_score": 0.8098,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8412,
+        "recency": 0.8101,
         "story_heat": 0.0
       },
       "category": "official",
@@ -413,7 +413,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -465,15 +465,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8088,
-      "importance": 0.8088,
-      "importance_score": 0.8088,
+      "score": 0.8038,
+      "importance": 0.8038,
+      "importance_score": 0.8038,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.76,
+        "recency": 0.7319,
         "story_heat": 0.0
       },
       "category": "official",
@@ -500,7 +500,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -552,15 +552,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.805,
-      "importance": 0.805,
-      "importance_score": 0.805,
+      "score": 0.7998,
+      "importance": 0.7998,
+      "importance_score": 0.7998,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7835,
+        "recency": 0.7546,
         "story_heat": 0.0
       },
       "category": "official",
@@ -587,7 +587,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -639,15 +639,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8048,
-      "importance": 0.8048,
-      "importance_score": 0.8048,
+      "score": 0.7996,
+      "importance": 0.7996,
+      "importance_score": 0.7996,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7822,
+        "recency": 0.7534,
         "story_heat": 0.0
       },
       "category": "official",
@@ -674,30 +674,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
-      "story_id": "story_0fdc2cecc1b6",
-      "title": "用Google Cloud TPUs训练下一代Olmo / Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "primary_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "story_id": "story_b5d0b1b9d5ef",
+      "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "primary_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "用Google Cloud TPUs训练下一代Olmo / Training the next Olmo with Google Cloud TPUs",
-          "title_zh": "用Google Cloud TPUs训练下一代Olmo",
-          "title_en": "Training the next Olmo with Google Cloud TPUs",
-          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+          "title_zh": "Nemotron 模型背后的开放数据",
+          "title_en": "The Open Data Behind Nemotron Models",
+          "title_original": "The Open Data Behind Nemotron Models",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T15:05:52Z",
+          "published_at": "2026-12-10T19:15:09Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -708,33 +708,33 @@
       ],
       "items": [
         {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "用Google Cloud TPUs训练下一代Olmo / Training the next Olmo with Google Cloud TPUs",
-          "title_zh": "用Google Cloud TPUs训练下一代Olmo",
-          "title_en": "Training the next Olmo with Google Cloud TPUs",
-          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+          "title_zh": "Nemotron 模型背后的开放数据",
+          "title_en": "The Open Data Behind Nemotron Models",
+          "title_original": "The Open Data Behind Nemotron Models",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T15:05:52Z",
+          "published_at": "2026-12-10T19:15:09Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.823,
-      "importance": 0.823,
-      "importance_score": 0.823,
+      "score": 0.8201,
+      "importance": 0.8201,
+      "importance_score": 0.8201,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.761,
+        "ai_relevance": 0.95,
+        "recency": 0.7783,
         "story_heat": 0.0
       },
       "category": "official",
@@ -743,17 +743,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T15:05:52Z",
-      "latest_at": "2026-12-10T15:05:52Z",
+      "earliest_at": "2026-12-10T19:15:09Z",
+      "latest_at": "2026-12-10T19:15:09Z",
       "primary_item": {
-        "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-        "title": "用Google Cloud TPUs训练下一代Olmo / Training the next Olmo with Google Cloud TPUs",
-        "title_zh": "用Google Cloud TPUs训练下一代Olmo",
-        "title_en": "Training the next Olmo with Google Cloud TPUs",
-        "title_original": "Training the next Olmo with Google Cloud TPUs",
+        "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+        "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+        "title_zh": "Nemotron 模型背后的开放数据",
+        "title_en": "The Open Data Behind Nemotron Models",
+        "title_original": "The Open Data Behind Nemotron Models",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
@@ -761,7 +761,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -813,15 +813,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8147,
-      "importance": 0.8147,
-      "importance_score": 0.8147,
+      "score": 0.8095,
+      "importance": 0.8095,
+      "importance_score": 0.8095,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.793,
+        "recency": 0.7638,
         "story_heat": 0.0
       },
       "category": "official",
@@ -848,7 +848,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -900,15 +900,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8068,
-      "importance": 0.8068,
-      "importance_score": 0.8068,
+      "score": 0.8019,
+      "importance": 0.8019,
+      "importance_score": 0.8019,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7491,
+        "recency": 0.7215,
         "story_heat": 0.0
       },
       "category": "official",
@@ -935,7 +935,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -987,15 +987,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8048,
-      "importance": 0.8048,
-      "importance_score": 0.8048,
+      "score": 0.7996,
+      "importance": 0.7996,
+      "importance_score": 0.7996,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7822,
+        "recency": 0.7534,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1022,7 +1022,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -1074,15 +1074,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7988,
-      "importance": 0.7988,
-      "importance_score": 0.7988,
+      "score": 0.7938,
+      "importance": 0.7938,
+      "importance_score": 0.7938,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.749,
+        "recency": 0.7214,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1109,7 +1109,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -1161,15 +1161,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.761,
+      "importance": 0.761,
+      "importance_score": 0.761,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9631,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1195,7 +1195,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
+      }
+    },
+    {
+      "story_id": "story_0fdc2cecc1b6",
+      "title": "用Google Cloud TPUs训练下一代Olmo / Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "primary_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+          "title": "用Google Cloud TPUs训练下一代Olmo / Training the next Olmo with Google Cloud TPUs",
+          "title_zh": "用Google Cloud TPUs训练下一代Olmo",
+          "title_en": "Training the next Olmo with Google Cloud TPUs",
+          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T15:05:52Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+          "title": "用Google Cloud TPUs训练下一代Olmo / Training the next Olmo with Google Cloud TPUs",
+          "title_zh": "用Google Cloud TPUs训练下一代Olmo",
+          "title_en": "Training the next Olmo with Google Cloud TPUs",
+          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T15:05:52Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8179,
+      "importance": 0.8179,
+      "importance_score": 0.8179,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.733,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T15:05:52Z",
+      "latest_at": "2026-12-10T15:05:52Z",
+      "primary_item": {
+        "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+        "title": "用Google Cloud TPUs训练下一代Olmo / Training the next Olmo with Google Cloud TPUs",
+        "title_zh": "用Google Cloud TPUs训练下一代Olmo",
+        "title_en": "Training the next Olmo with Google Cloud TPUs",
+        "title_original": "Training the next Olmo with Google Cloud TPUs",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -1247,15 +1334,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8142,
-      "importance": 0.8142,
-      "importance_score": 0.8142,
+      "score": 0.809,
+      "importance": 0.809,
+      "importance_score": 0.809,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7902,
+        "recency": 0.7611,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1282,7 +1369,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -1334,15 +1421,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8048,
-      "importance": 0.8048,
-      "importance_score": 0.8048,
+      "score": 0.7996,
+      "importance": 0.7996,
+      "importance_score": 0.7996,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7822,
+        "recency": 0.7534,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1369,94 +1456,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
-      }
-    },
-    {
-      "story_id": "story_4ad6407013e1",
-      "title": "面向澳大利亚用户的补充隐私信息 / Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "primary_url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-          "title": "面向澳大利亚用户的补充隐私信息 / Additional privacy information for Australian users",
-          "title_zh": "面向澳大利亚用户的补充隐私信息",
-          "title_en": "Additional privacy information for Australian users",
-          "title_original": "Additional privacy information for Australian users",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/policies/au-privacy-information",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T12:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-          "title": "面向澳大利亚用户的补充隐私信息 / Additional privacy information for Australian users",
-          "title_zh": "面向澳大利亚用户的补充隐私信息",
-          "title_en": "Additional privacy information for Australian users",
-          "title_original": "Additional privacy information for Australian users",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/policies/au-privacy-information",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T12:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.803,
-      "importance": 0.803,
-      "importance_score": 0.803,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7277,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T12:00:00Z",
-      "latest_at": "2026-12-10T12:00:00Z",
-      "primary_item": {
-        "id": "b94c68d633a79bf7edc6920c76b99b5e9e6658a3",
-        "title": "面向澳大利亚用户的补充隐私信息 / Additional privacy information for Australian users",
-        "title_zh": "面向澳大利亚用户的补充隐私信息",
-        "title_en": "Additional privacy information for Australian users",
-        "title_original": "Additional privacy information for Australian users",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/policies/au-privacy-information",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -1508,15 +1508,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7628,
-      "importance": 0.7628,
-      "importance_score": 0.7628,
+      "score": 0.7563,
+      "importance": 0.7563,
+      "importance_score": 0.7563,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9731,
+        "recency": 0.9372,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1542,7 +1542,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -1594,15 +1594,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8104,
-      "importance": 0.8104,
-      "importance_score": 0.8104,
+      "score": 0.805,
+      "importance": 0.805,
+      "importance_score": 0.805,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8135,
+        "recency": 0.7836,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1629,7 +1629,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -1681,15 +1681,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8028,
-      "importance": 0.8028,
-      "importance_score": 0.8028,
+      "score": 0.7977,
+      "importance": 0.7977,
+      "importance_score": 0.7977,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.771,
+        "recency": 0.7426,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1716,7 +1716,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     },
     {
@@ -1768,15 +1768,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7628,
-      "importance": 0.7628,
-      "importance_score": 0.7628,
+      "score": 0.7563,
+      "importance": 0.7563,
+      "importance_score": 0.7563,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9731,
+        "recency": 0.9372,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1802,7 +1802,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T10:04:27.970100Z"
+        "scored_at": "2026-12-11T12:40:23.295685Z"
       }
     }
   ]
