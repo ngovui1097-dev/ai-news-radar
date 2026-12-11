@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 12:36:32 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 15:48:03 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Codex CLI 0.176.1</title>
@@ -14,6 +14,14 @@
 <description>Codex CLI 0.176.1 (OpenAI Codex Changelog)</description>
 <category>Official update</category>
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Easing power grid congestion</title>
+<link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</link>
+<guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</guid>
+<description>Easing power grid congestion (Google DeepMind)</description>
+<category>Official update</category>
+<pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
 </item>
 <item>
 <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
@@ -40,12 +48,28 @@
 <pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
 </item>
 <item>
-<title>Investing in San Francisco</title>
-<link>https://openai.com/index/investing-in-san-francisco-housing</link>
-<guid isPermaLink="true">https://openai.com/index/investing-in-san-francisco-housing</guid>
-<description>Investing in San Francisco (OpenAI News)</description>
+<title>Playground is expanding to more countries and languages around the world.</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/playground-expansion</guid>
+<description>Playground is expanding to more countries and languages around the world. (Google AI Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
+<link>https://huggingface.co/blog/training-swarms-part-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/training-swarms-part-2</guid>
+<description>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Desktop 4.0: Copilot-assisted and per-account commits</title>
+<link>https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga</guid>
+<description>GitHub Desktop 4.0: Copilot-assisted and per-account commits (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Thu, 10 Dec 2026 17:56:49 +0000</pubDate>
 </item>
 <item>
 <title>Accurate, robust transcription for real-world audio</title>
@@ -56,10 +80,10 @@
 <pubDate>Thu, 10 Dec 2026 17:06:40 +0000</pubDate>
 </item>
 <item>
-<title>Playground is expanding to more countries and languages around the world.</title>
-<link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/playground-expansion</guid>
-<description>Playground is expanding to more countries and languages around the world. (Google AI Blog)</description>
+<title>Search Live adds new visual responses for your voice conversations.</title>
+<link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</link>
+<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</guid>
+<description>Search Live adds new visual responses for your voice conversations. (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
 </item>
@@ -72,52 +96,12 @@
 <pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Desktop 4.0: Copilot-assisted and per-account commits</title>
-<link>https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga</guid>
-<description>GitHub Desktop 4.0: Copilot-assisted and per-account commits (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Thu, 10 Dec 2026 17:56:49 +0000</pubDate>
-</item>
-<item>
-<title>Honoring human rights defenders</title>
-<link>https://openai.com/index/honoring-human-rights-defenders</link>
-<guid isPermaLink="true">https://openai.com/index/honoring-human-rights-defenders</guid>
-<description>Honoring human rights defenders (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Search Live adds new visual responses for your voice conversations.</title>
-<link>https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</link>
-<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live</guid>
-<description>Search Live adds new visual responses for your voice conversations. (Google AI Blog)</description>
-<category>Official update</category>
-<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
-</item>
-<item>
-<title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
-<link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
-<guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</guid>
-<description>AlphaFold Kinome: Mapping the internal wiring of the cell (Google DeepMind)</description>
-<category>Official update</category>
-<pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
-</item>
-<item>
 <title>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖</title>
 <link>https://www.aibase.com/news/32859</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32859</guid>
 <description>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Fri, 11 Dec 2026 10:00:27 +0000</pubDate>
-</item>
-<item>
-<title>Training the next Olmo with Google Cloud TPUs</title>
-<link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
-<description>Training the next Olmo with Google Cloud TPUs (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Thu, 10 Dec 2026 15:05:52 +0000</pubDate>
 </item>
 <item>
 <title>Image generation in GitHub Copilot is generally available</title>
@@ -164,6 +148,22 @@
 <link>https://www.aibase.com/news/32856</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32856</guid>
 <description>缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Fri, 11 Dec 2026 08:07:04 +0000</pubDate>
+</item>
+<item>
+<title>Issue artifacts are now generally available</title>
+<link>https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga</guid>
+<description>Issue artifacts are now generally available (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Thu, 10 Dec 2026 18:37:50 +0000</pubDate>
+</item>
+<item>
+<title>超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御</title>
+<link>https://www.aibase.com/news/32854</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32854</guid>
+<description>超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Fri, 11 Dec 2026 08:07:04 +0000</pubDate>
 </item>
