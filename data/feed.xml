@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 11 Dec 2026 18:38:07 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:27:30 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>Introducing GPT‑6.3 Astra</title>
+<link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+<guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Fri, 11 Dec 2026 19:19:47 +0000</pubDate>
+</item>
 <item>
 <title>Codex CLI 0.176.1</title>
 <link>https://developers.openai.com/codex/changelog</link>
@@ -24,14 +32,6 @@
 <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
 </item>
 <item>
-<title>Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug / How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
-<link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
 <link>https://huggingface.co/blog/hf-s3ream</link>
 <guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
@@ -40,20 +40,12 @@
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Copilot 中的程序化工具调用 / Programmatic tool calling in GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot</guid>
-<description>GitHub Changelog</description>
+<title>Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug / How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
+<link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
+<description>OpenAI News</description>
 <category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 19:34:24 +0000</pubDate>
-</item>
-<item>
-<title>2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident</title>
-<link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident</link>
-<guid isPermaLink="true">https://blog.github.com/security/update-on-the-may-2026-github-security-incident</guid>
-<description>GitHub AI &amp; ML</description>
-<category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 22:01:44 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
@@ -62,22 +54,6 @@
 <description>Hugging Face Blog</description>
 <category>官方更新</category>
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Issue 状态与仓库看板预览功能改进 / Issue statuses and repository boards preview improvements</title>
-<link>https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 19:43:04 +0000</pubDate>
-</item>
-<item>
-<title>Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models</title>
-<link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 10 Dec 2026 19:15:09 +0000</pubDate>
 </item>
 <item>
 <title>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖</title>
@@ -136,6 +112,14 @@
 <pubDate>Fri, 11 Dec 2026 13:27:41 +0000</pubDate>
 </item>
 <item>
+<title>Altertable.ai — 让您的公司数据发挥作用的代理平台 / Altertable.ai — The agentic platform that puts your company data to work</title>
+<link>https://www.producthunt.com/products/altertable</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/altertable</guid>
+<description>The agentic platform that puts your company data to work（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Fri, 11 Dec 2026 22:27:27 +0000</pubDate>
+</item>
+<item>
 <title>伊丽莎白·沃伦 (Elizabeth Warren) 正在为人工智能行业磨刀霍霍 / Elizabeth Warren is sharpening her knives for the AI industry</title>
 <link>https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang</link>
 <guid isPermaLink="true">https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang</guid>
@@ -144,12 +128,12 @@
 <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Claude Duet — 主动式 AI 工作代理 / Claude Duet — Proactive AI agent for work</title>
-<link>https://www.producthunt.com/products/claude</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
-<description>Proactive AI agent for work（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Fri, 11 Dec 2026 18:40:39 +0000</pubDate>
+<title>大规模进化策略：超越强化学习的 LLM 微调</title>
+<link>https://arxiv.org/abs/2509.24372</link>
+<guid isPermaLink="true">https://arxiv.org/abs/2509.24372</guid>
+<description>arxiv.org</description>
+<category>多源热议</category>
+<pubDate>Fri, 11 Dec 2026 20:55:29 +0000</pubDate>
 </item>
 <item>
 <title>打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件</title>
@@ -160,12 +144,28 @@
 <pubDate>Fri, 11 Dec 2026 06:48:07 +0000</pubDate>
 </item>
 <item>
+<title>Claude Duet — 主动式 AI 工作代理 / Claude Duet — Proactive AI agent for work</title>
+<link>https://www.producthunt.com/products/claude</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
+<description>Proactive AI agent for work（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Fri, 11 Dec 2026 22:30:57 +0000</pubDate>
+</item>
+<item>
 <title>Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了</title>
 <link>https://twitter.com/jcenters/status/2131159012800626885</link>
 <guid isPermaLink="true">https://twitter.com/jcenters/status/2131159012800626885</guid>
 <description>twitter.com</description>
 <category>多源热议</category>
 <pubDate>Fri, 11 Dec 2026 17:43:41 +0000</pubDate>
+</item>
+<item>
+<title>桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能</title>
+<link>https://www.aibase.com/news/32853</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32853</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Fri, 11 Dec 2026 06:48:07 +0000</pubDate>
 </item>
 </channel>
 </rss>
