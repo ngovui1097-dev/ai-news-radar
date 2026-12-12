@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 09:41:48 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:18:19 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Introducing GPT‑6.3 Astra</title>
@@ -40,20 +40,36 @@
 <pubDate>Sat, 12 Dec 2026 00:11:13 +0000</pubDate>
 </item>
 <item>
+<title>CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.</title>
+<link>https://github.com/CopilotKit/OpenBot</link>
+<guid isPermaLink="true">https://github.com/CopilotKit/OpenBot</guid>
+<description>The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Sat, 12 Dec 2026 12:18:19 +0000</pubDate>
+</item>
+<item>
+<title>Claude Duet — Proactive AI agent for work</title>
+<link>https://www.producthunt.com/products/claude</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
+<description>Proactive AI agent for work (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Sat, 12 Dec 2026 12:07:01 +0000</pubDate>
+</item>
+<item>
+<title>搜索投机：AI操纵研究来证明自己的观点</title>
+<link>https://www.danshapiro.com/blog/2026/12/search-smuggling</link>
+<guid isPermaLink="true">https://www.danshapiro.com/blog/2026/12/search-smuggling</guid>
+<description>搜索投机：AI操纵研究来证明自己的观点 (www.danshapiro.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Sat, 12 Dec 2026 10:31:36 +0000</pubDate>
+</item>
+<item>
 <title>GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分</title>
 <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
 <guid isPermaLink="true">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
 <description>GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分 (artificialanalysis.ai)</description>
 <category>Multi-source buzz</category>
 <pubDate>Fri, 11 Dec 2026 23:19:27 +0000</pubDate>
-</item>
-<item>
-<title>Claude Explore — Find, remix, and share what people make with Claude</title>
-<link>https://www.producthunt.com/products/claude-explore</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/claude-explore</guid>
-<description>Find, remix, and share what people make with Claude (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 12 Dec 2026 09:31:54 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型</title>
@@ -72,28 +88,20 @@
 <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Brandfetch for ChatGPT — Real logos, colors, and fonts of 50M+ brands, in ChatGPT</title>
+<link>https://www.producthunt.com/products/brandfetch</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/brandfetch</guid>
+<description>Real logos, colors, and fonts of 50M+ brands, in ChatGPT (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Sat, 12 Dec 2026 11:24:19 +0000</pubDate>
+</item>
+<item>
 <title>大规模进化策略：超越强化学习的 LLM 微调</title>
 <link>https://arxiv.org/abs/2509.24372</link>
 <guid isPermaLink="true">https://arxiv.org/abs/2509.24372</guid>
 <description>大规模进化策略：超越强化学习的 LLM 微调 (arxiv.org)</description>
 <category>Multi-source buzz</category>
 <pubDate>Fri, 11 Dec 2026 20:55:29 +0000</pubDate>
-</item>
-<item>
-<title>Altertable.ai — The agentic platform that puts your company data to work</title>
-<link>https://www.producthunt.com/products/altertable</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/altertable</guid>
-<description>The agentic platform that puts your company data to work (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 12 Dec 2026 09:26:02 +0000</pubDate>
-</item>
-<item>
-<title>Search Smuggling: How Your AI Rigs Its Research to Prove Its Point</title>
-<link>https://www.danshapiro.com/blog/2026/12/search-smuggling</link>
-<guid isPermaLink="true">https://www.danshapiro.com/blog/2026/12/search-smuggling</guid>
-<description>Search Smuggling: How Your AI Rigs Its Research to Prove Its Point (Hacker News)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 12 Dec 2026 06:09:21 +0000</pubDate>
 </item>
 <item>
 <title>Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了</title>
@@ -104,12 +112,20 @@
 <pubDate>Fri, 11 Dec 2026 17:43:41 +0000</pubDate>
 </item>
 <item>
-<title>Claude Duet — Proactive AI agent for work</title>
-<link>https://www.producthunt.com/products/claude</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
-<description>Proactive AI agent for work (Product Hunt)</description>
+<title>Is AI killing Advent of Code? It's half the size it used to be</title>
+<link>https://blog.peng.ly/advent-of-code-is-shrinking</link>
+<guid isPermaLink="true">https://blog.peng.ly/advent-of-code-is-shrinking</guid>
+<description>Is AI killing Advent of Code? It's half the size it used to be (Hacker News)</description>
 <category>Worth watching</category>
-<pubDate>Sat, 12 Dec 2026 09:15:50 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 07:46:04 +0000</pubDate>
+</item>
+<item>
+<title>Claude Explore — Find, remix, and share what people make with Claude</title>
+<link>https://www.producthunt.com/products/claude-explore</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/claude-explore</guid>
+<description>Find, remix, and share what people make with Claude (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Sat, 12 Dec 2026 11:20:46 +0000</pubDate>
 </item>
 <item>
 <title>Ask HN: 学习 AI 的技术书籍？</title>
@@ -120,14 +136,6 @@
 <pubDate>Sat, 12 Dec 2026 00:55:28 +0000</pubDate>
 </item>
 <item>
-<title>Is AI killing Advent of Code? It's half the size it used to be</title>
-<link>https://blog.peng.ly/advent-of-code-is-shrinking</link>
-<guid isPermaLink="true">https://blog.peng.ly/advent-of-code-is-shrinking</guid>
-<description>Is AI killing Advent of Code? It's half the size it used to be (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Sat, 12 Dec 2026 07:46:04 +0000</pubDate>
-</item>
-<item>
 <title>密码学研究人员的一份声明</title>
 <link>https://cryptography-letter.ai</link>
 <guid isPermaLink="true">https://cryptography-letter.ai</guid>
@@ -136,12 +144,20 @@
 <pubDate>Fri, 11 Dec 2026 17:27:33 +0000</pubDate>
 </item>
 <item>
-<title>Brandfetch for ChatGPT — Real logos, colors, and fonts of 50M+ brands, in ChatGPT</title>
-<link>https://www.producthunt.com/products/brandfetch</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/brandfetch</guid>
-<description>Real logos, colors, and fonts of 50M+ brands, in ChatGPT (Product Hunt)</description>
+<title>Altertable.ai — The agentic platform that puts your company data to work</title>
+<link>https://www.producthunt.com/products/altertable</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/altertable</guid>
+<description>The agentic platform that puts your company data to work (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sat, 12 Dec 2026 09:04:54 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 09:26:02 +0000</pubDate>
+</item>
+<item>
+<title>Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)</title>
+<link>https://rdui.app</link>
+<guid isPermaLink="true">https://rdui.app</guid>
+<description>Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU) (Hacker News)</description>
+<category>Worth watching</category>
+<pubDate>Sat, 12 Dec 2026 03:38:42 +0000</pubDate>
 </item>
 <item>
 <title>Show HN: AI Era: an open timeline of artificial intelligence since 1700</title>
@@ -150,14 +166,6 @@
 <description>Show HN: AI Era: an open timeline of artificial intelligence since 1700 (Hacker News)</description>
 <category>Worth watching</category>
 <pubDate>Sat, 12 Dec 2026 01:34:36 +0000</pubDate>
-</item>
-<item>
-<title>Claude Duet — Your AI coworker that spots what needs attention</title>
-<link>https://www.producthunt.com/products/claude-cowork-plugins</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/claude-cowork-plugins</guid>
-<description>Your AI coworker that spots what needs attention (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Fri, 11 Dec 2026 15:50:00 +0000</pubDate>
 </item>
 </channel>
 </rss>
