@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 03:57:48 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 07:12:18 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Decision models in GitHub Copilot</title>
@@ -14,6 +14,14 @@
 <description>Decision models in GitHub Copilot (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Sat, 12 Dec 2026 20:14:56 +0000</pubDate>
+</item>
+<item>
+<title>何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本</title>
+<link>https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50</link>
+<guid isPermaLink="true">https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50</guid>
+<description>何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本 (Daily Digest)</description>
+<category>Industry news</category>
+<pubDate>Sun, 13 Dec 2026 04:29:36 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI reportedly sees major revenue slowdown</title>
@@ -29,7 +37,7 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
 <description>OpenAI's new flagship that sees, hears and works for hours (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 13 Dec 2026 03:26:04 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 07:13:19 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI 对广义黎曼假设的证明通过了 Lean 检查</title>
@@ -54,14 +62,6 @@
 <description>The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. (GitHub Trending)</description>
 <category>Worth watching</category>
 <pubDate>Sat, 12 Dec 2026 12:18:19 +0000</pubDate>
-</item>
-<item>
-<title>搜索投机：AI操纵研究来证明自己的观点</title>
-<link>https://www.danshapiro.com/blog/2026/12/search-smuggling</link>
-<guid isPermaLink="true">https://www.danshapiro.com/blog/2026/12/search-smuggling</guid>
-<description>搜索投机：AI操纵研究来证明自己的观点 (www.danshapiro.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 12 Dec 2026 10:31:36 +0000</pubDate>
 </item>
 <item>
 <title>AI has cracked Russia's doomsday radio, the most famous numbers station</title>
