@@ -5,16 +5,8 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 18:15:24 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 22:28:17 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
-<item>
-<title>Decision models in GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk</guid>
-<description>Decision models in GitHub Copilot (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Sat, 12 Dec 2026 20:14:56 +0000</pubDate>
-</item>
 <item>
 <title>何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本</title>
 <link>https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50</link>
@@ -29,7 +21,7 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
 <description>Google's speech-to-text for live calls and long recordings (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 13 Dec 2026 18:07:06 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 22:31:02 +0000</pubDate>
 </item>
 <item>
 <title>AlexsJones/llmfit — Hundreds of models &amp; providers. One command to find what runs on your hardware.</title>
@@ -40,12 +32,28 @@
 <pubDate>Sun, 13 Dec 2026 12:12:50 +0000</pubDate>
 </item>
 <item>
+<title>AI每15天就能写出相当于整个公共互联网的内容</title>
+<link>https://www.sid.ai/research/llm-output-vs-human-text</link>
+<guid isPermaLink="true">https://www.sid.ai/research/llm-output-vs-human-text</guid>
+<description>AI每15天就能写出相当于整个公共互联网的内容 (www.sid.ai)</description>
+<category>Multi-source buzz</category>
+<pubDate>Sun, 13 Dec 2026 20:23:46 +0000</pubDate>
+</item>
+<item>
 <title>Free AI Mastering — AI mastering that runs in your browser – no upload to master</title>
 <link>https://www.producthunt.com/products/free-ai-mastering</link>
 <guid isPermaLink="true">https://www.producthunt.com/products/free-ai-mastering</guid>
 <description>AI mastering that runs in your browser – no upload to master (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Sun, 13 Dec 2026 18:04:24 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 20:44:19 +0000</pubDate>
+</item>
+<item>
+<title>Bild AI (YC W25) Is a Founding Product Engineer</title>
+<link>https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</link>
+<guid isPermaLink="true">https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</guid>
+<description>Bild AI (YC W25) Is a Founding Product Engineer (Hacker News)</description>
+<category>Worth watching</category>
+<pubDate>Sun, 13 Dec 2026 21:00:31 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI 对广义黎曼假设的证明通过了 Lean 检查</title>
@@ -54,30 +62,6 @@
 <description>OpenAI 对广义黎曼假设的证明通过了 Lean 检查 (math.mit.edu)</description>
 <category>Multi-source buzz</category>
 <pubDate>Sun, 13 Dec 2026 00:55:30 +0000</pubDate>
-</item>
-<item>
-<title>据报道，OpenAI收入增长大幅放缓</title>
-<link>https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98</link>
-<guid isPermaLink="true">https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98</guid>
-<description>据报道，OpenAI收入增长大幅放缓 (www.wsj.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sun, 13 Dec 2026 00:55:30 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI 声称证明了 Schanuel 猜想 [pdf]</title>
-<link>https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf</link>
-<guid isPermaLink="true">https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf</guid>
-<description>OpenAI 声称证明了 Schanuel 猜想 [pdf] (github.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sat, 12 Dec 2026 23:51:36 +0000</pubDate>
-</item>
-<item>
-<title>AI has cracked Russia's doomsday radio, the most famous numbers station</title>
-<link>https://100toolkit.com/blog/uvb-76</link>
-<guid isPermaLink="true">https://100toolkit.com/blog/uvb-76</guid>
-<description>AI has cracked Russia's doomsday radio, the most famous numbers station</description>
-<category>Worth watching</category>
-<pubDate>Sat, 12 Dec 2026 21:12:56 +0000</pubDate>
 </item>
 </channel>
 </rss>
