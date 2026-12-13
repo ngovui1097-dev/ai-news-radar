@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 13 Dec 2026 07:12:18 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 09:55:53 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot</title>
@@ -37,7 +37,7 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
 <description>OpenAI's new flagship that sees, hears and works for hours（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Sun, 13 Dec 2026 07:13:19 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 09:47:20 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI 对广义黎曼假设的证明通过了 Lean 检查</title>
@@ -67,17 +67,9 @@
 <title>AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station</title>
 <link>https://100toolkit.com/blog/uvb-76</link>
 <guid isPermaLink="true">https://100toolkit.com/blog/uvb-76</guid>
-<description>Hacker News</description>
-<category>值得关注</category>
-<pubDate>Sat, 12 Dec 2026 21:12:56 +0000</pubDate>
-</item>
-<item>
-<title>人工智能正在扼杀代码的出现吗？它的大小是原来的一半 / Is AI killing Advent of Code? It's half the size it used to be</title>
-<link>https://blog.peng.ly/advent-of-code-is-shrinking</link>
-<guid isPermaLink="true">https://blog.peng.ly/advent-of-code-is-shrinking</guid>
 <description>Hacker News · 24h最热</description>
 <category>值得关注</category>
-<pubDate>Sat, 12 Dec 2026 07:46:04 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 21:12:56 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI 证明了 abc 猜想 [pdf]</title>

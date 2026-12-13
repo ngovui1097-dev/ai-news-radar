@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:15:55.945703Z",
+  "generated_at": "2026-12-13T09:59:24.362600Z",
   "date": "2026-12-13",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-13T07:12:18.142423Z"
+      "observed_at": "2026-12-13T09:55:53.228341Z"
     },
     {
-      "id": "project_fd09bfda6c40",
-      "project_name": "SidePulse",
-      "url": "https://www.producthunt.com/products/sidepulse",
-      "summary": "Your AI agents’ status, glowing in your MacBook’s SD slot",
+      "id": "project_108cd114a8f6",
+      "project_name": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "summary": "AI mastering that runs in your browser – no upload to master",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Your AI agents’ status, glowing in your MacBook’s SD slot」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Your AI agents’ status, glowing in your MacBook’s SD slot\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-10-16T09:12:46Z",
-      "updated_at": "2026-12-13T06:31:26Z",
+      "recommend_reason_zh": "体验它主打的「AI mastering that runs in your browser – no upload to master」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"AI mastering that runs in your browser – no upload to master\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-12T06:51:14Z",
+      "updated_at": "2026-12-13T09:48:18Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-13T07:15:47.284768Z"
+      "observed_at": "2026-12-13T09:59:14.791135Z"
     },
     {
       "id": "project_27841687e7bc",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-13T07:12:18.142423Z"
+      "observed_at": "2026-12-13T09:55:53.228341Z"
     },
     {
-      "id": "project_81940bdb180e",
-      "project_name": "Tickabee",
-      "url": "https://www.producthunt.com/products/tickabee",
-      "summary": "Schedule social media inside ChatGPT and Claude",
+      "id": "project_7a30330e1716",
+      "project_name": "Aucert",
+      "url": "https://www.producthunt.com/products/aucert",
+      "summary": "AI experts that test your mobile app on every build",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Schedule social media inside ChatGPT and Claude」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Schedule social media inside ChatGPT and Claude\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-11-10T17:48:26Z",
-      "updated_at": "2026-12-13T07:02:35Z",
+      "recommend_reason_zh": "体验它主打的「AI experts that test your mobile app on every build」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"AI experts that test your mobile app on every build\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-11T17:21:37Z",
+      "updated_at": "2026-12-13T09:48:19Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-13T07:15:47.284768Z"
+      "observed_at": "2026-12-13T09:59:14.791135Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 12,
-      "duration_ms": 1095,
+      "duration_ms": 942,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 95,
+      "duration_ms": 57,
       "error": null
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T07:12:18.142423Z",
+  "generated_at": "2026-12-13T09:55:53.228341Z",
   "window_hours": 24,
-  "total_items": 10,
+  "total_items": 9,
   "items": [
     {
       "story_id": "story_c2204d32305e",
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8257,
-      "importance": 0.8257,
-      "importance_score": 0.8257,
+      "score": 0.8197,
+      "importance": 0.8197,
+      "importance_score": 0.8197,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8537,
+        "recency": 0.8207,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T07:15:59.723088Z"
+        "scored_at": "2026-12-13T09:59:29.580336Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7607,
-      "importance": 0.7607,
-      "importance_score": 0.7607,
+      "score": 0.754,
+      "importance": 0.754,
+      "importance_score": 0.754,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9616,
+        "recency": 0.9245,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -173,7 +173,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T07:15:59.723088Z"
+        "scored_at": "2026-12-13T09:59:29.580336Z"
       }
     },
     {
@@ -217,7 +217,7 @@
           "recency_basis": null
         },
         {
-          "id": "60c4858a222f5938d3a1c73f9109f2cf819f368b",
+          "id": "de6504964da99e5332a254f9ff264c06730fb9ca",
           "title": "据报道，OpenAI收入增长大幅放缓 / OpenAI reportedly sees major revenue slowdown",
           "title_zh": "据报道，OpenAI收入增长大幅放缓",
           "title_en": "OpenAI reportedly sees major revenue slowdown",
@@ -225,9 +225,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-12T21:00:02Z",
           "updated_at": null,
           "recency_basis": null
@@ -251,7 +251,7 @@
       ],
       "source_count": 4,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "TechCrunch AI",
         "hackernews",
         "www.wsj.com"
@@ -290,7 +290,7 @@
           "recency_basis": null
         },
         {
-          "id": "60c4858a222f5938d3a1c73f9109f2cf819f368b",
+          "id": "de6504964da99e5332a254f9ff264c06730fb9ca",
           "title": "据报道，OpenAI收入增长大幅放缓 / OpenAI reportedly sees major revenue slowdown",
           "title_zh": "据报道，OpenAI收入增长大幅放缓",
           "title_en": "OpenAI reportedly sees major revenue slowdown",
@@ -298,9 +298,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-12T21:00:02Z",
           "updated_at": null,
           "recency_basis": null
@@ -324,15 +324,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.6788,
-      "importance": 0.6788,
-      "importance_score": 0.6788,
+      "score": 0.6731,
+      "importance": 0.6731,
+      "importance_score": 0.6731,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.82,
+        "recency": 0.7884,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -357,7 +357,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T07:15:59.723088Z"
+        "scored_at": "2026-12-13T09:59:29.580336Z"
       }
     },
     {
@@ -381,7 +381,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-11T21:25:35Z",
-          "updated_at": "2026-12-13T07:13:19Z",
+          "updated_at": "2026-12-13T09:47:20Z",
           "recency_basis": "updated_at"
         },
         {
@@ -420,7 +420,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-11T21:25:35Z",
-          "updated_at": "2026-12-13T07:13:19Z",
+          "updated_at": "2026-12-13T09:47:20Z",
           "recency_basis": "updated_at"
         },
         {
@@ -442,15 +442,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5938,
+      "importance": 0.5938,
+      "importance_score": 0.5938,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9979,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -458,7 +458,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-12T12:00:43.121000Z",
-      "latest_at": "2026-12-13T07:13:19Z",
+      "latest_at": "2026-12-13T09:47:20Z",
       "primary_item": {
         "id": "4f9e3cacb089276ea5a61732200f39259b90ceff",
         "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
@@ -475,7 +475,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T07:15:59.723088Z"
+        "scored_at": "2026-12-13T09:59:29.580336Z"
       }
     },
     {
@@ -593,15 +593,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5552,
-      "importance": 0.5552,
-      "importance_score": 0.5552,
+      "score": 0.5488,
+      "importance": 0.5488,
+      "importance_score": 0.5488,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9133,
+        "recency": 0.878,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -626,7 +626,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T07:15:59.723088Z"
+        "scored_at": "2026-12-13T09:59:29.580336Z"
       }
     },
     {
@@ -654,7 +654,7 @@
           "recency_basis": null
         },
         {
-          "id": "3d198d762a8f347623748214e7bd62f4a26a580a",
+          "id": "3f387e9439cb1795f237e10f6cd0ea213fba3ff9",
           "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf] / OpenAI claims a proof of Schanuel's conjecture [pdf]",
           "title_zh": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
           "title_en": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
@@ -662,9 +662,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-12T21:35:37Z",
           "updated_at": null,
           "recency_basis": null
@@ -688,7 +688,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "github.com",
         "hackernews"
       ],
@@ -710,7 +710,7 @@
           "recency_basis": null
         },
         {
-          "id": "3d198d762a8f347623748214e7bd62f4a26a580a",
+          "id": "3f387e9439cb1795f237e10f6cd0ea213fba3ff9",
           "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf] / OpenAI claims a proof of Schanuel's conjecture [pdf]",
           "title_zh": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
           "title_en": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
@@ -718,9 +718,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-12T21:35:37Z",
           "updated_at": null,
           "recency_basis": null
@@ -744,15 +744,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5527,
-      "importance": 0.5527,
-      "importance_score": 0.5527,
+      "score": 0.5464,
+      "importance": 0.5464,
+      "importance_score": 0.5464,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8994,
+        "recency": 0.8646,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -777,7 +777,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T07:15:59.723088Z"
+        "scored_at": "2026-12-13T09:59:29.580336Z"
       }
     },
     {
@@ -862,15 +862,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5512,
-      "importance": 0.5512,
-      "importance_score": 0.5512,
+      "score": 0.5459,
+      "importance": 0.5459,
+      "importance_score": 0.5459,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7612,
+        "recency": 0.7318,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -895,7 +895,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T07:15:59.723088Z"
+        "scored_at": "2026-12-13T09:59:29.580336Z"
       }
     },
     {
@@ -903,156 +903,38 @@
       "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
       "url": "https://100toolkit.com/blog/uvb-76",
       "primary_url": "https://100toolkit.com/blog/uvb-76",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "13e1d2ec1cd05c0d0dc0c92053c983a358cf2208",
-          "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "title_zh": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台",
-          "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "title_original": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://100toolkit.com/blog/uvb-76",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T21:12:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c036c6dad11eea282f94cd2098e05e9c28c4bcbc",
-          "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "title_zh": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台",
-          "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "title_original": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50869673",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T21:12:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "13e1d2ec1cd05c0d0dc0c92053c983a358cf2208",
-          "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "title_zh": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台",
-          "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "title_original": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://100toolkit.com/blog/uvb-76",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T21:12:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c036c6dad11eea282f94cd2098e05e9c28c4bcbc",
-          "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "title_zh": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台",
-          "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "title_original": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50869673",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T21:12:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5216,
-      "importance": 0.5216,
-      "importance_score": 0.5216,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8657,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T21:12:56Z",
-      "latest_at": "2026-12-12T21:12:56Z",
-      "primary_item": {
-        "id": "13e1d2ec1cd05c0d0dc0c92053c983a358cf2208",
-        "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
-        "title_zh": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台",
-        "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-        "title_original": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://100toolkit.com/blog/uvb-76",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-13T07:15:59.723088Z"
-      }
-    },
-    {
-      "story_id": "story_6c70dc72b6de",
-      "title": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半 / Is AI killing Advent of Code? It's half the size it used to be",
-      "url": "https://blog.peng.ly/advent-of-code-is-shrinking",
-      "primary_url": "https://blog.peng.ly/advent-of-code-is-shrinking",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "bde335847b691245cff6af07d0613eae7619126b",
-          "title": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半 / Is AI killing Advent of Code? It's half the size it used to be",
-          "title_zh": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半",
-          "title_en": "Is AI killing Advent of Code? It's half the size it used to be",
-          "title_original": "Is AI killing Advent of Code? It's half the size it used to be",
+          "id": "bce1b78fa7d72bc20034f513fde4f5428aa36255",
+          "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "title_zh": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台",
+          "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "title_original": "AI has cracked Russia's doomsday radio, the most famous numbers station",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.peng.ly/advent-of-code-is-shrinking",
+          "url": "https://100toolkit.com/blog/uvb-76",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-12T07:46:04Z",
+          "published_at": "2026-12-12T21:12:56Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "d50be0505ffb1430d9f3f515f54950c5f8eac0a9",
-          "title": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半 / Is AI killing Advent of Code? It's half the size it used to be",
-          "title_zh": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半",
-          "title_en": "Is AI killing Advent of Code? It's half the size it used to be",
-          "title_original": "Is AI killing Advent of Code? It's half the size it used to be",
+          "id": "c036c6dad11eea282f94cd2098e05e9c28c4bcbc",
+          "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "title_zh": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台",
+          "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "title_original": "AI has cracked Russia's doomsday radio, the most famous numbers station",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50863489",
+          "url": "https://news.ycombinator.com/item?id=50869673",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-12T07:46:04Z",
+          "published_at": "2026-12-12T21:12:56Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1064,74 +946,74 @@
       ],
       "items": [
         {
-          "id": "bde335847b691245cff6af07d0613eae7619126b",
-          "title": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半 / Is AI killing Advent of Code? It's half the size it used to be",
-          "title_zh": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半",
-          "title_en": "Is AI killing Advent of Code? It's half the size it used to be",
-          "title_original": "Is AI killing Advent of Code? It's half the size it used to be",
+          "id": "bce1b78fa7d72bc20034f513fde4f5428aa36255",
+          "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "title_zh": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台",
+          "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "title_original": "AI has cracked Russia's doomsday radio, the most famous numbers station",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.peng.ly/advent-of-code-is-shrinking",
+          "url": "https://100toolkit.com/blog/uvb-76",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-12T07:46:04Z",
+          "published_at": "2026-12-12T21:12:56Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "d50be0505ffb1430d9f3f515f54950c5f8eac0a9",
-          "title": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半 / Is AI killing Advent of Code? It's half the size it used to be",
-          "title_zh": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半",
-          "title_en": "Is AI killing Advent of Code? It's half the size it used to be",
-          "title_original": "Is AI killing Advent of Code? It's half the size it used to be",
+          "id": "c036c6dad11eea282f94cd2098e05e9c28c4bcbc",
+          "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "title_zh": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台",
+          "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+          "title_original": "AI has cracked Russia's doomsday radio, the most famous numbers station",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50863489",
+          "url": "https://news.ycombinator.com/item?id=50869673",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-12T07:46:04Z",
+          "published_at": "2026-12-12T21:12:56Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4941,
-      "importance": 0.4941,
-      "importance_score": 0.4941,
+      "score": 0.5156,
+      "importance": 0.5156,
+      "importance_score": 0.5156,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7129,
+        "recency": 0.8322,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-12T07:46:04Z",
-      "latest_at": "2026-12-12T07:46:04Z",
+      "earliest_at": "2026-12-12T21:12:56Z",
+      "latest_at": "2026-12-12T21:12:56Z",
       "primary_item": {
-        "id": "bde335847b691245cff6af07d0613eae7619126b",
-        "title": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半 / Is AI killing Advent of Code? It's half the size it used to be",
-        "title_zh": "人工智能正在扼杀代码的出现吗？它的大小是原来的一半",
-        "title_en": "Is AI killing Advent of Code? It's half the size it used to be",
-        "title_original": "Is AI killing Advent of Code? It's half the size it used to be",
+        "id": "bce1b78fa7d72bc20034f513fde4f5428aa36255",
+        "title": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台 / AI has cracked Russia's doomsday radio, the most famous numbers station",
+        "title_zh": "AI破解了俄罗斯最著名的数字电台——世界末日广播电台",
+        "title_en": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+        "title_original": "AI has cracked Russia's doomsday radio, the most famous numbers station",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.peng.ly/advent-of-code-is-shrinking",
+        "url": "https://100toolkit.com/blog/uvb-76",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
-      "persona_score": 0,
+      "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T07:15:59.723088Z"
+        "scored_at": "2026-12-13T09:59:29.580336Z"
       }
     },
     {
@@ -1216,15 +1098,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5163,
-      "importance": 0.5163,
-      "importance_score": 0.5163,
+      "score": 0.5105,
+      "importance": 0.5105,
+      "importance_score": 0.5105,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8359,
+        "recency": 0.8036,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1249,7 +1131,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T07:15:59.723088Z"
+        "scored_at": "2026-12-13T09:59:29.580336Z"
       }
     }
   ]
