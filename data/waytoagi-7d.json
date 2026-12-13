@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:12:50.111312Z",
+  "generated_at": "2026-12-13T15:21:16.456055Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
@@ -34,7 +34,7 @@
     {
       "date": "2026-12-12",
       "title": "Claude Code 防失忆完整指南：关掉 400K 偷压缩 + 清退假连接 MCP（保姆级教程）",
-      "summary": "Claude Code 防失忆完整指南：关掉 400K 偷压缩 + 清退假连接 MCP（保姆级教程）",
+      "summary": "明明有百万级上下文窗口，为什么 Claude Code 写着写着就忘了最初的需求，甚至午休回来就“失忆”了？作者通过本机实测，排查出三个容易被忽略的问题：提前压缩对话、长时间闲置后自动生成摘要，以及常驻插件占用过多记忆空间。",
       "url": "https://waytoagi.feishu.cn/wiki/JHFXweupciNc0bkf1UAcVVyynph?from=from_copylink"
     },
     {
@@ -73,7 +73,7 @@
     {
       "date": "2026-12-12",
       "title": "Claude Code 防失忆完整指南：关掉 400K 偷压缩 + 清退假连接 MCP（保姆级教程）",
-      "summary": "Claude Code 防失忆完整指南：关掉 400K 偷压缩 + 清退假连接 MCP（保姆级教程）",
+      "summary": "明明有百万级上下文窗口，为什么 Claude Code 写着写着就忘了最初的需求，甚至午休回来就“失忆”了？作者通过本机实测，排查出三个容易被忽略的问题：提前压缩对话、长时间闲置后自动生成摘要，以及常驻插件占用过多记忆空间。",
       "url": "https://waytoagi.feishu.cn/wiki/JHFXweupciNc0bkf1UAcVVyynph?from=from_copylink"
     },
     {
