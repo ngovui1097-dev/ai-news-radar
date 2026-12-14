@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:09:40.970021Z",
+  "generated_at": "2026-12-14T12:54:57.725579Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7631,
+      "importance": 0.7631,
+      "importance_score": 0.7631,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.975,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -86,7 +86,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -138,15 +138,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7631,
+      "importance": 0.7631,
+      "importance_score": 0.7631,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.975,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -172,7 +172,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -224,15 +224,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7614,
-      "importance": 0.7614,
-      "importance_score": 0.7614,
+      "score": 0.7571,
+      "importance": 0.7571,
+      "importance_score": 0.7571,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9656,
+        "recency": 0.9415,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -258,7 +258,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -310,15 +310,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7614,
-      "importance": 0.7614,
-      "importance_score": 0.7614,
+      "score": 0.7571,
+      "importance": 0.7571,
+      "importance_score": 0.7571,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9656,
+        "recency": 0.9415,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -344,7 +344,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -396,15 +396,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7614,
-      "importance": 0.7614,
-      "importance_score": 0.7614,
+      "score": 0.7571,
+      "importance": 0.7571,
+      "importance_score": 0.7571,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9656,
+        "recency": 0.9415,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -430,7 +430,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -482,15 +482,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7576,
-      "importance": 0.7576,
-      "importance_score": 0.7576,
+      "score": 0.7534,
+      "importance": 0.7534,
+      "importance_score": 0.7534,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9446,
+        "recency": 0.921,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -516,7 +516,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
+      }
+    },
+    {
+      "story_id": "story_397b3514e50a",
+      "title": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+      "url": "https://www.producthunt.com/products/reply-io",
+      "primary_url": "https://www.producthunt.com/products/reply-io",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
+          "title": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_zh": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队",
+          "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "summary": "A GTM team of nine specialists inside your AI agent",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-03T09:41:19Z",
+          "updated_at": "2026-12-14T12:56:41Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "b230e7f004a36931bbe8ceda586295a71daa9362",
+          "title": "Jason AI GTM Harness",
+          "title_zh": null,
+          "title_en": "Jason AI GTM Harness",
+          "title_original": "Jason AI GTM Harness",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T12:58:27.748000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
+          "title": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_zh": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队",
+          "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+          "summary": "A GTM team of nine specialists inside your AI agent",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-03T09:41:19Z",
+          "updated_at": "2026-12-14T12:56:41Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "b230e7f004a36931bbe8ceda586295a71daa9362",
+          "title": "Jason AI GTM Harness",
+          "title_zh": null,
+          "title_en": "Jason AI GTM Harness",
+          "title_original": "Jason AI GTM Harness",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/reply-io",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T12:58:27.748000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-14T12:56:41Z",
+      "latest_at": "2026-12-14T12:58:27.748000Z",
+      "primary_item": {
+        "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
+        "title": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+        "title_zh": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队",
+        "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+        "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
+        "summary": "A GTM team of nine specialists inside your AI agent",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/reply-io",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -601,15 +719,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5897,
+      "importance": 0.5897,
+      "importance_score": 0.5897,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.975,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -634,125 +752,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
-      }
-    },
-    {
-      "story_id": "story_0a4518227ed1",
-      "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-      "url": "https://www.producthunt.com/products/gemini-6",
-      "primary_url": "https://www.producthunt.com/products/gemini-6",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
-          "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
-          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "summary": "Google's speech-to-text for live calls and long recordings",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-10T17:12:43Z",
-          "updated_at": "2026-12-14T08:07:50Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
-          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
-          "title_zh": "Gemini 转录 1 和直播 1",
-          "title_en": "Gemini Transcribe 1 & Live 1",
-          "title_original": "Gemini Transcribe 1 & Live 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T12:03:19.313000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
-          "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
-          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-          "summary": "Google's speech-to-text for live calls and long recordings",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-10T17:12:43Z",
-          "updated_at": "2026-12-14T08:07:50Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
-          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
-          "title_zh": "Gemini 转录 1 和直播 1",
-          "title_en": "Gemini Transcribe 1 & Live 1",
-          "title_original": "Gemini Transcribe 1 & Live 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/gemini-6",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T12:03:19.313000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5865,
-      "importance": 0.5865,
-      "importance_score": 0.5865,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9572,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-13T12:03:19.313000Z",
-      "latest_at": "2026-12-14T08:07:50Z",
-      "primary_item": {
-        "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
-        "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-        "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
-        "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-        "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
-        "summary": "Google's speech-to-text for live calls and long recordings",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/gemini-6",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -903,15 +903,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5778,
-      "importance": 0.5778,
-      "importance_score": 0.5778,
+      "score": 0.5737,
+      "importance": 0.5737,
+      "importance_score": 0.5737,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8999,
+        "recency": 0.8774,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -936,7 +936,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -988,15 +988,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7576,
-      "importance": 0.7576,
-      "importance_score": 0.7576,
+      "score": 0.7534,
+      "importance": 0.7534,
+      "importance_score": 0.7534,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9446,
+        "recency": 0.921,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1022,7 +1022,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -1107,15 +1107,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5897,
+      "importance": 0.5897,
+      "importance_score": 0.5897,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.975,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1140,125 +1140,124 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
-      "story_id": "story_4d7e49ca19d1",
-      "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "primary_url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
+      "story_id": "story_c4941bfe6ba0",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "primary_url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
-          "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
-          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "summary": "AI mastering that runs in your browser – no upload to master",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-12T06:51:14Z",
-          "updated_at": "2026-12-14T06:45:12Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
-          "title": "免费 AI 母带制作 / Free AI Mastering",
-          "title_zh": "免费 AI 母带制作",
-          "title_en": "Free AI Mastering",
-          "title_original": "Free AI Mastering",
+          "id": "15d5786b0aa2bfd64552f6c467a09cbcd529c990",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-v4.1-Flash-1214",
+          "title_original": "DeepSeek-v4.1-Flash-1214",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T12:03:19.313000Z",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-14T12:40:17Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "04cc61c34d9f4c5eb57e2ee686937e6dc77384aa",
+          "title": "DeepSeek-v4.1-Flash-1214 is out",
+          "title_zh": null,
+          "title_en": "DeepSeek-v4.1-Flash-1214 is out",
+          "title_original": "DeepSeek-v4.1-Flash-1214 is out",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-14T12:06:02Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Product Hunt",
-        "producthunt"
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
-          "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
-          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-          "summary": "AI mastering that runs in your browser – no upload to master",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-12T06:51:14Z",
-          "updated_at": "2026-12-14T06:45:12Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
-          "title": "免费 AI 母带制作 / Free AI Mastering",
-          "title_zh": "免费 AI 母带制作",
-          "title_en": "Free AI Mastering",
-          "title_original": "Free AI Mastering",
+          "id": "15d5786b0aa2bfd64552f6c467a09cbcd529c990",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-v4.1-Flash-1214",
+          "title_original": "DeepSeek-v4.1-Flash-1214",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/free-ai-mastering",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T12:03:19.313000Z",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-14T12:40:17Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "04cc61c34d9f4c5eb57e2ee686937e6dc77384aa",
+          "title": "DeepSeek-v4.1-Flash-1214 is out",
+          "title_zh": null,
+          "title_en": "DeepSeek-v4.1-Flash-1214 is out",
+          "title_original": "DeepSeek-v4.1-Flash-1214 is out",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-14T12:06:02Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5831,
-      "importance": 0.5831,
-      "importance_score": 0.5831,
+      "score": 0.5452,
+      "importance": 0.5452,
+      "importance_score": 0.5452,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9383,
+        "recency": 0.9965,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-13T12:03:19.313000Z",
-      "latest_at": "2026-12-14T06:45:12Z",
+      "earliest_at": "2026-12-14T12:06:02Z",
+      "latest_at": "2026-12-14T12:40:17Z",
       "primary_item": {
-        "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
-        "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-        "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
-        "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-        "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
-        "summary": "AI mastering that runs in your browser – no upload to master",
+        "id": "15d5786b0aa2bfd64552f6c467a09cbcd529c990",
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "title_zh": null,
+        "title_en": "DeepSeek-v4.1-Flash-1214",
+        "title_original": "DeepSeek-v4.1-Flash-1214",
+        "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/free-ai-mastering",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
+        "url": "https://api-docs.deepseek.com/zh-cn/updates",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -1310,15 +1309,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7576,
-      "importance": 0.7576,
-      "importance_score": 0.7576,
+      "score": 0.7534,
+      "importance": 0.7534,
+      "importance_score": 0.7534,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9446,
+        "recency": 0.921,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1344,7 +1343,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
+      }
+    },
+    {
+      "story_id": "story_a4ed3a5b396a",
+      "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "primary_url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "www.air.security",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "574dbd279206d0385825ca005dd1958832aaa6e6",
+          "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+          "title_zh": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+          "title_en": null,
+          "title_original": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "source": "www.air.security",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-14T11:18:44.624000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4393dd245f84c7780f51ce7cda2c2de5dbbf3b52",
+          "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_zh": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+          "title_en": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_original": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-13T18:47:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "www.air.security"
+      ],
+      "items": [
+        {
+          "id": "574dbd279206d0385825ca005dd1958832aaa6e6",
+          "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+          "title_zh": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+          "title_en": null,
+          "title_original": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "source": "www.air.security",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-14T11:18:44.624000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4393dd245f84c7780f51ce7cda2c2de5dbbf3b52",
+          "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延 / AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_zh": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+          "title_en": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "title_original": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-13T18:47:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5417,
+      "importance": 0.5417,
+      "importance_score": 0.5417,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9771,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T18:47:49Z",
+      "latest_at": "2026-12-14T11:18:44.624000Z",
+      "primary_item": {
+        "id": "574dbd279206d0385825ca005dd1958832aaa6e6",
+        "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+        "title_zh": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+        "title_en": null,
+        "title_original": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.air.security/blog-posts/ai-hulud",
+        "source": "www.air.security",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -1462,15 +1579,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5362,
-      "importance": 0.5362,
-      "importance_score": 0.5362,
+      "score": 0.5326,
+      "importance": 0.5326,
+      "importance_score": 0.5326,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.808,
+        "recency": 0.7878,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1495,7 +1612,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -1580,15 +1697,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5233,
-      "importance": 0.5233,
-      "importance_score": 0.5233,
+      "score": 0.5193,
+      "importance": 0.5193,
+      "importance_score": 0.5193,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8749,
+        "recency": 0.853,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1613,7 +1730,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -1665,15 +1782,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7576,
-      "importance": 0.7576,
-      "importance_score": 0.7576,
+      "score": 0.7534,
+      "importance": 0.7534,
+      "importance_score": 0.7534,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9446,
+        "recency": 0.921,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1699,7 +1816,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -1751,15 +1868,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7576,
-      "importance": 0.7576,
-      "importance_score": 0.7576,
+      "score": 0.7534,
+      "importance": 0.7534,
+      "importance_score": 0.7534,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9446,
+        "recency": 0.921,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1785,125 +1902,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
-      }
-    },
-    {
-      "story_id": "story_57ccc9673be5",
-      "title": "AlexsJones/llmfit — 数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。 / AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "primary_url": "https://github.com/AlexsJones/llmfit",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "798a819c189c063fd360cef7713cd3c947016238",
-          "title": "AlexsJones/llmfit — 数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。 / AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "title_zh": "AlexsJones/llmfit — 数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。",
-          "title_en": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "title_original": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/AlexsJones/llmfit",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "69e96b91552f5a09de216d4948aab174a73d92c3",
-          "title": "AlexsJones 投稿项目：llmfit / AlexsJones /      llmfit",
-          "title_zh": "AlexsJones 投稿项目：llmfit",
-          "title_en": "AlexsJones /      llmfit",
-          "title_original": "AlexsJones /      llmfit",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/AlexsJones/llmfit",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T12:01:09.021000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "798a819c189c063fd360cef7713cd3c947016238",
-          "title": "AlexsJones/llmfit — 数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。 / AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "title_zh": "AlexsJones/llmfit — 数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。",
-          "title_en": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "title_original": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-          "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/AlexsJones/llmfit",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "69e96b91552f5a09de216d4948aab174a73d92c3",
-          "title": "AlexsJones 投稿项目：llmfit / AlexsJones /      llmfit",
-          "title_zh": "AlexsJones 投稿项目：llmfit",
-          "title_en": "AlexsJones /      llmfit",
-          "title_original": "AlexsJones /      llmfit",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/AlexsJones/llmfit",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T12:01:09.021000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5434,
-      "importance": 0.5434,
-      "importance_score": 0.5434,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.7179,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-13T12:01:09.021000Z",
-      "latest_at": "2026-12-13T12:12:50.111312Z",
-      "primary_item": {
-        "id": "798a819c189c063fd360cef7713cd3c947016238",
-        "title": "AlexsJones/llmfit — 数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。 / AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-        "title_zh": "AlexsJones/llmfit — 数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。",
-        "title_en": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-        "title_original": "AlexsJones/llmfit — Hundreds of models & providers. One command to find what runs on your hardware.",
-        "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
-        "recommend_reason_zh": null,
-        "url": "https://github.com/AlexsJones/llmfit",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -1988,15 +1987,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5125,
-      "importance": 0.5125,
-      "importance_score": 0.5125,
+      "score": 0.5089,
+      "importance": 0.5089,
+      "importance_score": 0.5089,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8152,
+        "recency": 0.7948,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2021,7 +2020,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     },
     {
@@ -2073,21 +2072,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7524,
-      "importance": 0.7524,
-      "importance_score": 0.7524,
+      "score": 0.7482,
+      "importance": 0.7482,
+      "importance_score": 0.7482,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9154,
+        "recency": 0.8925,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-14T05:02:23.044273Z",
       "latest_at": "2026-12-14T05:02:23.044273Z",
@@ -2107,7 +2105,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T11:13:28.681159Z"
+        "scored_at": "2026-12-14T12:58:45.977219Z"
       }
     }
   ]
