@@ -5,15 +5,47 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 18:43:03 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 22:33:10 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
+<item>
+<title>Meet Skydive</title>
+<link>https://openai.com/index/meet-skydive</link>
+<guid isPermaLink="true">https://openai.com/index/meet-skydive</guid>
+<description>Meet Skydive (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 19:34:36 +0000</pubDate>
+</item>
+<item>
+<title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
+<link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
+<description>Programmatic Inference: Compiling Requests into Self-Verifying Programs (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 21:49:44 +0000</pubDate>
+</item>
+<item>
+<title>npm to end direct publishing with bypass-2FA tokens</title>
+<link>https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</guid>
+<description>npm to end direct publishing with bypass-2FA tokens (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 20:10:38 +0000</pubDate>
+</item>
+<item>
+<title>Skydive in the ChatGPT desktop app for Mac</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>Skydive in the ChatGPT desktop app for Mac (OpenAI Codex Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
 <link>https://openai.com/index/norad-tracks-santa-2026</link>
 <guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
 <description>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” (OpenAI News)</description>
 <category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 18:43:03 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Package firewall now supports Python packages</title>
@@ -32,6 +64,14 @@
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Is insurance the answer?</title>
+<link>https://openai.com/index/is-insurance-the-answer</link>
+<guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
+<description>Is insurance the answer? (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Code scanning webhook for completed SARIF uploads</title>
 <link>https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion</guid>
@@ -40,20 +80,20 @@
 <pubDate>Mon, 14 Dec 2026 18:03:52 +0000</pubDate>
 </item>
 <item>
-<title>At CodeRabbit, a designer turns ideas into software with Codex</title>
-<link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
-<description>At CodeRabbit, a designer turns ideas into software with Codex (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic</title>
 <link>https://www.aibase.com/news/32886</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32886</guid>
 <description>OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 14 Dec 2026 11:09:40 +0000</pubDate>
+</item>
+<item>
+<title>At CodeRabbit, a designer turns ideas into software with Codex</title>
+<link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
+<description>At CodeRabbit, a designer turns ideas into software with Codex (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻</title>
@@ -120,52 +160,12 @@
 <pubDate>Mon, 14 Dec 2026 11:13:11 +0000</pubDate>
 </item>
 <item>
-<title>年轻观众对 AI 制作的内容兴趣正在减退</title>
-<link>https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content</link>
-<guid isPermaLink="true">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content</guid>
-<description>年轻观众对 AI 制作的内容兴趣正在减退 (kidscreen.com)</description>
+<title>使用一小时后，DeepSeek v4.1 Flash 1214</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="true">https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</guid>
+<description>使用一小时后，DeepSeek v4.1 Flash 1214 (openrouter.ai)</description>
 <category>Multi-source buzz</category>
-<pubDate>Mon, 14 Dec 2026 03:51:32 +0000</pubDate>
-</item>
-<item>
-<title>狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波</title>
-<link>https://www.aibase.com/news/32876</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32876</guid>
-<description>狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 14 Dec 2026 07:13:01 +0000</pubDate>
-</item>
-<item>
-<title>openai/skills — Skills Catalog for Codex</title>
-<link>https://github.com/openai/skills</link>
-<guid isPermaLink="true">https://github.com/openai/skills</guid>
-<description>Skills Catalog for Codex (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 11:13:11 +0000</pubDate>
-</item>
-<item>
-<title>Ask HN: 你如何应对 AI 焦虑？</title>
-<link>https://news.ycombinator.com/item?id=50890747</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50890747</guid>
-<description>Ask HN: 你如何应对 AI 焦虑？ (news.ycombinator.com)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 16:06:41 +0000</pubDate>
-</item>
-<item>
-<title>Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch</title>
-<link>https://news.ycombinator.com/item?id=50891117</link>
-<guid isPermaLink="true">https://news.ycombinator.com/item?id=50891117</guid>
-<description>Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch (hackernews)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 15:15:28 +0000</pubDate>
-</item>
-<item>
-<title>耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园</title>
-<link>https://www.aibase.com/news/32877</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32877</guid>
-<description>耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 14 Dec 2026 07:13:01 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 19:02:48 +0000</pubDate>
 </item>
 </channel>
 </rss>
