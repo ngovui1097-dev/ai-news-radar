@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T12:54:57.725579Z",
+  "generated_at": "2026-12-14T15:59:54.451033Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
-  "total_events": 12,
+  "total_events": 15,
   "events": [
     {
       "story_id": "story_47f5ee2621dd",
@@ -18,9 +18,9 @@
       "similarity": 1.0
     },
     {
-      "story_id": "story_cdb2b1064114",
-      "item_id": "c2edeb9982bbb539f801cebf5f73dc9d7e00deb0",
-      "merged_into": "story_cdb2b1064114",
+      "story_id": "story_25ec4866e139",
+      "item_id": "56758e6161faeffd5aaf6f1096f8e7613a4867f3",
+      "merged_into": "story_25ec4866e139",
       "reason": "title_similarity",
       "similarity": 1.0
     },
@@ -75,15 +75,36 @@
     },
     {
       "story_id": "story_c4941bfe6ba0",
-      "item_id": "15d5786b0aa2bfd64552f6c467a09cbcd529c990",
+      "item_id": "98b76171aab63a7ea70b80ea031448a4a7148bdd",
+      "merged_into": "story_c4941bfe6ba0",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_43d65f43b24c",
+      "item_id": "88d347f11fb5dded9519f6144ceb556873d1bf74",
+      "merged_into": "story_43d65f43b24c",
+      "reason": "title_similarity",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_c4941bfe6ba0",
+      "item_id": "285254dcea3eb7b97635d3c6be65e4746f3734b2",
       "merged_into": "story_c4941bfe6ba0",
       "reason": "title_similarity",
       "similarity": 0.8727
     },
     {
-      "story_id": "story_397b3514e50a",
-      "item_id": "b230e7f004a36931bbe8ceda586295a71daa9362",
-      "merged_into": "story_397b3514e50a",
+      "story_id": "story_c4941bfe6ba0",
+      "item_id": "d77f13582e61fa93b22033cfa5d4357b49ebace3",
+      "merged_into": "story_c4941bfe6ba0",
+      "reason": "title_similarity",
+      "similarity": 0.8727
+    },
+    {
+      "story_id": "story_6d448c360169",
+      "item_id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
+      "merged_into": "story_6d448c360169",
       "reason": "canonical_url",
       "similarity": 1.0
     }
