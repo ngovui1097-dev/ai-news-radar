@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:55:20.811462Z",
+  "generated_at": "2026-12-15T06:50:06.806343Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8757,
-      "importance": 0.8757,
-      "importance_score": 0.8757,
+      "score": 0.8715,
+      "importance": 0.8715,
+      "importance_score": 0.8715,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8541,
+        "recency": 0.8308,
         "story_heat": 0.5
       },
       "category": "official",
@@ -154,7 +154,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -206,15 +206,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8425,
-      "importance": 0.8425,
-      "importance_score": 0.8425,
+      "score": 0.838,
+      "importance": 0.838,
+      "importance_score": 0.838,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9026,
+        "recency": 0.878,
         "story_heat": 0.0
       },
       "category": "official",
@@ -241,7 +241,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -293,15 +293,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8226,
-      "importance": 0.8226,
-      "importance_score": 0.8226,
+      "score": 0.8183,
+      "importance": 0.8183,
+      "importance_score": 0.8183,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8814,
+        "recency": 0.8574,
         "story_heat": 0.0
       },
       "category": "official",
@@ -328,7 +328,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -380,15 +380,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8302,
-      "importance": 0.8302,
-      "importance_score": 0.8302,
+      "score": 0.8259,
+      "importance": 0.8259,
+      "importance_score": 0.8259,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8791,
+        "recency": 0.8552,
         "story_heat": 0.0
       },
       "category": "official",
@@ -415,7 +415,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -467,15 +467,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8186,
-      "importance": 0.8186,
-      "importance_score": 0.8186,
+      "score": 0.8144,
+      "importance": 0.8144,
+      "importance_score": 0.8144,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8589,
+        "recency": 0.8355,
         "story_heat": 0.0
       },
       "category": "official",
@@ -502,30 +502,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
-      "story_id": "story_794c7b062cde",
-      "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-      "url": "https://www.aibase.com/news/32904",
-      "primary_url": "https://www.aibase.com/news/32904",
+      "story_id": "story_0721cefa378a",
+      "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+      "url": "https://www.aibase.com/news/32906",
+      "primary_url": "https://www.aibase.com/news/32906",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
-          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-          "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "title_zh": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
           "title_en": null,
-          "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "title_original": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32904",
+          "url": "https://www.aibase.com/news/32906",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T04:55:20.811462Z",
+          "published_at": "2026-12-15T06:50:06.806343Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -536,18 +536,18 @@
       ],
       "items": [
         {
-          "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
-          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-          "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "title_zh": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
           "title_en": null,
-          "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "title_original": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32904",
+          "url": "https://www.aibase.com/news/32906",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T04:55:20.811462Z",
+          "published_at": "2026-12-15T06:50:06.806343Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -570,17 +570,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T04:55:20.811462Z",
-      "latest_at": "2026-12-15T04:55:20.811462Z",
+      "earliest_at": "2026-12-15T06:50:06.806343Z",
+      "latest_at": "2026-12-15T06:50:06.806343Z",
       "primary_item": {
-        "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
-        "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-        "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+        "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+        "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+        "title_zh": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
         "title_en": null,
-        "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+        "title_original": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32904",
+        "url": "https://www.aibase.com/news/32906",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -588,7 +588,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -640,15 +640,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8257,
-      "importance": 0.8257,
-      "importance_score": 0.8257,
+      "score": 0.8215,
+      "importance": 0.8215,
+      "importance_score": 0.8215,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8541,
+        "recency": 0.8308,
         "story_heat": 0.0
       },
       "category": "official",
@@ -675,7 +675,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -727,15 +727,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8179,
-      "importance": 0.8179,
-      "importance_score": 0.8179,
+      "score": 0.8137,
+      "importance": 0.8137,
+      "importance_score": 0.8137,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8549,
+        "recency": 0.8316,
         "story_heat": 0.0
       },
       "category": "official",
@@ -762,30 +762,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
-      "story_id": "story_abf0c3a3062d",
-      "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
-      "url": "https://www.aibase.com/news/32902",
-      "primary_url": "https://www.aibase.com/news/32902",
+      "story_id": "story_aa69703d86a3",
+      "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+      "url": "https://www.aibase.com/news/32907",
+      "primary_url": "https://www.aibase.com/news/32907",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "eb342587707cff3dffef95ef89ecf86be21213d1",
-          "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
-          "title_zh": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+          "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "title_zh": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
           "title_en": null,
-          "title_original": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+          "title_original": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32902",
+          "url": "https://www.aibase.com/news/32907",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T04:55:20.811462Z",
+          "published_at": "2026-12-15T06:50:06.806343Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -796,18 +796,18 @@
       ],
       "items": [
         {
-          "id": "eb342587707cff3dffef95ef89ecf86be21213d1",
-          "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
-          "title_zh": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+          "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "title_zh": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
           "title_en": null,
-          "title_original": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+          "title_original": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32902",
+          "url": "https://www.aibase.com/news/32907",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T04:55:20.811462Z",
+          "published_at": "2026-12-15T06:50:06.806343Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -830,17 +830,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T04:55:20.811462Z",
-      "latest_at": "2026-12-15T04:55:20.811462Z",
+      "earliest_at": "2026-12-15T06:50:06.806343Z",
+      "latest_at": "2026-12-15T06:50:06.806343Z",
       "primary_item": {
-        "id": "eb342587707cff3dffef95ef89ecf86be21213d1",
-        "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
-        "title_zh": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+        "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+        "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+        "title_zh": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
         "title_en": null,
-        "title_original": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+        "title_original": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32902",
+        "url": "https://www.aibase.com/news/32907",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -848,7 +848,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -900,15 +900,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.813,
-      "importance": 0.813,
-      "importance_score": 0.813,
+      "score": 0.8091,
+      "importance": 0.8091,
+      "importance_score": 0.8091,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7832,
+        "recency": 0.7619,
         "story_heat": 0.0
       },
       "category": "official",
@@ -935,30 +935,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
-      "story_id": "story_0c8c1b5bbebd",
-      "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-      "url": "https://www.aibase.com/news/32903",
-      "primary_url": "https://www.aibase.com/news/32903",
+      "story_id": "story_e10ae7f4d7dd",
+      "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+      "url": "https://www.aibase.com/news/32908",
+      "primary_url": "https://www.aibase.com/news/32908",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
-          "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-          "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "id": "fa0ed559dec4156ab32fcfe4ee96d5c4e56583c3",
+          "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "title_zh": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
           "title_en": null,
-          "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "title_original": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32903",
+          "url": "https://www.aibase.com/news/32908",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T04:55:20.811462Z",
+          "published_at": "2026-12-15T06:50:06.806343Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -969,18 +969,18 @@
       ],
       "items": [
         {
-          "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
-          "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-          "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "id": "fa0ed559dec4156ab32fcfe4ee96d5c4e56583c3",
+          "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "title_zh": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
           "title_en": null,
-          "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "title_original": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32903",
+          "url": "https://www.aibase.com/news/32908",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T04:55:20.811462Z",
+          "published_at": "2026-12-15T06:50:06.806343Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1003,17 +1003,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T04:55:20.811462Z",
-      "latest_at": "2026-12-15T04:55:20.811462Z",
+      "earliest_at": "2026-12-15T06:50:06.806343Z",
+      "latest_at": "2026-12-15T06:50:06.806343Z",
       "primary_item": {
-        "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
-        "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-        "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+        "id": "fa0ed559dec4156ab32fcfe4ee96d5c4e56583c3",
+        "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+        "title_zh": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
         "title_en": null,
-        "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+        "title_original": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32903",
+        "url": "https://www.aibase.com/news/32908",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1021,30 +1021,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
-      "story_id": "story_d9da39e2a31d",
-      "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-      "url": "https://www.aibase.com/news/32901",
-      "primary_url": "https://www.aibase.com/news/32901",
+      "story_id": "story_db6f135be185",
+      "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+      "url": "https://www.aibase.com/news/32905",
+      "primary_url": "https://www.aibase.com/news/32905",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8cf6d6f906eda57e42cdd3527032bf284a44ff35",
-          "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-          "title_zh": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+          "id": "6fb9453bfbe76048bedea844e1c70a639222a467",
+          "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "title_zh": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
           "title_en": null,
-          "title_original": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+          "title_original": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32901",
+          "url": "https://www.aibase.com/news/32905",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T04:55:20.811462Z",
+          "published_at": "2026-12-15T06:50:06.806343Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1055,18 +1055,18 @@
       ],
       "items": [
         {
-          "id": "8cf6d6f906eda57e42cdd3527032bf284a44ff35",
-          "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-          "title_zh": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+          "id": "6fb9453bfbe76048bedea844e1c70a639222a467",
+          "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "title_zh": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
           "title_en": null,
-          "title_original": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+          "title_original": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32901",
+          "url": "https://www.aibase.com/news/32905",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T04:55:20.811462Z",
+          "published_at": "2026-12-15T06:50:06.806343Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1089,17 +1089,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T04:55:20.811462Z",
-      "latest_at": "2026-12-15T04:55:20.811462Z",
+      "earliest_at": "2026-12-15T06:50:06.806343Z",
+      "latest_at": "2026-12-15T06:50:06.806343Z",
       "primary_item": {
-        "id": "8cf6d6f906eda57e42cdd3527032bf284a44ff35",
-        "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-        "title_zh": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+        "id": "6fb9453bfbe76048bedea844e1c70a639222a467",
+        "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+        "title_zh": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
         "title_en": null,
-        "title_original": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+        "title_original": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32901",
+        "url": "https://www.aibase.com/news/32905",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1107,30 +1107,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
-      "story_id": "story_6a64ff5acd1d",
-      "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
-      "url": "https://www.aibase.com/news/32893",
-      "primary_url": "https://www.aibase.com/news/32893",
+      "story_id": "story_794c7b062cde",
+      "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+      "url": "https://www.aibase.com/news/32904",
+      "primary_url": "https://www.aibase.com/news/32904",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
-          "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
-          "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
+          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
           "title_en": null,
-          "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32893",
+          "url": "https://www.aibase.com/news/32904",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T02:58:43.722483Z",
+          "published_at": "2026-12-15T04:55:20.811462Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1141,33 +1141,33 @@
       ],
       "items": [
         {
-          "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
-          "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
-          "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
+          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
           "title_en": null,
-          "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32893",
+          "url": "https://www.aibase.com/news/32904",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T02:58:43.722483Z",
+          "published_at": "2026-12-15T04:55:20.811462Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
+      "score": 0.7627,
+      "importance": 0.7627,
+      "importance_score": 0.7627,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9723,
+        "recency": 0.9728,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1175,17 +1175,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T02:58:43.722483Z",
-      "latest_at": "2026-12-15T02:58:43.722483Z",
+      "earliest_at": "2026-12-15T04:55:20.811462Z",
+      "latest_at": "2026-12-15T04:55:20.811462Z",
       "primary_item": {
-        "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
-        "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
-        "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+        "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
+        "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+        "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
         "title_en": null,
-        "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+        "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32893",
+        "url": "https://www.aibase.com/news/32904",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1193,7 +1193,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -1278,15 +1278,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6383,
-      "importance": 0.6383,
-      "importance_score": 0.6383,
+      "score": 0.6337,
+      "importance": 0.6337,
+      "importance_score": 0.6337,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.58,
         "ai_relevance": 0.76,
-        "recency": 0.9419,
+        "recency": 0.9163,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1311,7 +1311,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -1335,7 +1335,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-03T09:41:19Z",
-          "updated_at": "2026-12-15T04:51:56Z",
+          "updated_at": "2026-12-15T06:47:43Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1390,7 +1390,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-03T09:41:19Z",
-          "updated_at": "2026-12-15T04:51:56Z",
+          "updated_at": "2026-12-15T06:47:43Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1436,7 +1436,7 @@
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9992,
+        "recency": 0.9994,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1444,7 +1444,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-14T12:58:27.748000Z",
-      "latest_at": "2026-12-15T04:51:56Z",
+      "latest_at": "2026-12-15T06:47:43Z",
       "primary_item": {
         "id": "f9262761b69d546ac35969af26a69796aac3735e",
         "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
@@ -1461,30 +1461,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
-      "story_id": "story_49f1afbe05e1",
-      "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
-      "url": "https://www.aibase.com/news/32894",
-      "primary_url": "https://www.aibase.com/news/32894",
+      "story_id": "story_abf0c3a3062d",
+      "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+      "url": "https://www.aibase.com/news/32902",
+      "primary_url": "https://www.aibase.com/news/32902",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "6570f808726fbff00cf123548e4378a837c075d0",
-          "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
-          "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "id": "eb342587707cff3dffef95ef89ecf86be21213d1",
+          "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+          "title_zh": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
           "title_en": null,
-          "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_original": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32894",
+          "url": "https://www.aibase.com/news/32902",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T02:58:43.722483Z",
+          "published_at": "2026-12-15T04:55:20.811462Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1495,33 +1495,33 @@
       ],
       "items": [
         {
-          "id": "6570f808726fbff00cf123548e4378a837c075d0",
-          "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
-          "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "id": "eb342587707cff3dffef95ef89ecf86be21213d1",
+          "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+          "title_zh": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
           "title_en": null,
-          "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_original": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32894",
+          "url": "https://www.aibase.com/news/32902",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T02:58:43.722483Z",
+          "published_at": "2026-12-15T04:55:20.811462Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
+      "score": 0.7627,
+      "importance": 0.7627,
+      "importance_score": 0.7627,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9723,
+        "recency": 0.9728,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1529,17 +1529,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T02:58:43.722483Z",
-      "latest_at": "2026-12-15T02:58:43.722483Z",
+      "earliest_at": "2026-12-15T04:55:20.811462Z",
+      "latest_at": "2026-12-15T04:55:20.811462Z",
       "primary_item": {
-        "id": "6570f808726fbff00cf123548e4378a837c075d0",
-        "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
-        "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+        "id": "eb342587707cff3dffef95ef89ecf86be21213d1",
+        "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+        "title_zh": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
         "title_en": null,
-        "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+        "title_original": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32894",
+        "url": "https://www.aibase.com/news/32902",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1547,30 +1547,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
-      "story_id": "story_37a6e75a78dc",
-      "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-      "url": "https://www.aibase.com/news/32897",
-      "primary_url": "https://www.aibase.com/news/32897",
+      "story_id": "story_0c8c1b5bbebd",
+      "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+      "url": "https://www.aibase.com/news/32903",
+      "primary_url": "https://www.aibase.com/news/32903",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
-          "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-          "title_zh": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+          "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
+          "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
           "title_en": null,
-          "title_original": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+          "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32897",
+          "url": "https://www.aibase.com/news/32903",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T02:58:43.722483Z",
+          "published_at": "2026-12-15T04:55:20.811462Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1581,33 +1581,33 @@
       ],
       "items": [
         {
-          "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
-          "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-          "title_zh": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+          "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
+          "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
           "title_en": null,
-          "title_original": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+          "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32897",
+          "url": "https://www.aibase.com/news/32903",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-15T02:58:43.722483Z",
+          "published_at": "2026-12-15T04:55:20.811462Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7626,
-      "importance": 0.7626,
-      "importance_score": 0.7626,
+      "score": 0.7627,
+      "importance": 0.7627,
+      "importance_score": 0.7627,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9723,
+        "recency": 0.9728,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1615,17 +1615,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T02:58:43.722483Z",
-      "latest_at": "2026-12-15T02:58:43.722483Z",
+      "earliest_at": "2026-12-15T04:55:20.811462Z",
+      "latest_at": "2026-12-15T04:55:20.811462Z",
       "primary_item": {
-        "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
-        "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-        "title_zh": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+        "id": "8eca3881ae244de47ec9a6e2697834b0be16e434",
+        "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+        "title_zh": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
         "title_en": null,
-        "title_original": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+        "title_original": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32897",
+        "url": "https://www.aibase.com/news/32903",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1633,7 +1633,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -1751,15 +1751,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.568,
-      "importance": 0.568,
-      "importance_score": 0.568,
+      "score": 0.5632,
+      "importance": 0.5632,
+      "importance_score": 0.5632,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9846,
+        "recency": 0.9578,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1784,7 +1784,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -1902,15 +1902,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5646,
-      "importance": 0.5646,
-      "importance_score": 0.5646,
+      "score": 0.5599,
+      "importance": 0.5599,
+      "importance_score": 0.5599,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9658,
+        "recency": 0.9395,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1935,7 +1935,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     },
     {
@@ -2085,15 +2085,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5592,
-      "importance": 0.5592,
-      "importance_score": 0.5592,
+      "score": 0.5553,
+      "importance": 0.5553,
+      "importance_score": 0.5553,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7966,
+        "recency": 0.7749,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -2118,7 +2118,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T04:59:03.505871Z"
+        "scored_at": "2026-12-15T06:54:01.393397Z"
       }
     }
   ]
