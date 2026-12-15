@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T00:21:50.949048Z",
+  "generated_at": "2026-12-15T02:58:43.722483Z",
   "ok": true,
   "active_count": 1,
   "providers": [
@@ -18,11 +18,11 @@
       "provider": "OpenAI",
       "title": "Delays opening and sharing files in ChatGPT",
       "title_zh": "Delays opening and sharing files in ChatGPT",
-      "status": "investigating",
+      "status": "monitoring",
       "impact": "minor",
       "started_at": "2026-12-14T23:26:17Z",
-      "updated_at": "2026-12-14T23:26:17Z",
-      "message": "We’ve identified an issue delaying access to some uploaded files in ChatGPT, including attachments in Pages and files in shared conversations. Affected files may remain in a processing state or be temporarily unavailable to open or share after upload. We’re working to reduce processing delays and restore access to affected files.",
+      "updated_at": "2026-12-15T01:35:11Z",
+      "message": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
       "affected_components": [],
       "url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT"
     }
