@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 14 Dec 2026 22:33:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 00:21:50 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>认识一下 Skydive / Meet Skydive</title>
@@ -32,14 +32,6 @@
 <pubDate>Mon, 14 Dec 2026 20:10:38 +0000</pubDate>
 </item>
 <item>
-<title>适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>OpenAI Codex Changelog</description>
-<category>官方更新</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力 / OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
 <link>https://openai.com/index/norad-tracks-santa-2026</link>
 <guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
@@ -54,14 +46,6 @@
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Mon, 14 Dec 2026 18:23:16 +0000</pubDate>
-</item>
-<item>
-<title>聊天和工作现在集中在一处 / Chat and Work are now in one place</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>OpenAI Codex Changelog</description>
-<category>官方更新</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Is insurance the answer?</title>
@@ -88,12 +72,12 @@
 <pubDate>Mon, 14 Dec 2026 11:09:40 +0000</pubDate>
 </item>
 <item>
-<title>在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex</title>
-<link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
+<title>在超级智能时代保持人类的理解 / Preserving human understanding in the age of superintelligence</title>
+<link>https://openai.com/index/preserving-human-understanding</link>
+<guid isPermaLink="true">https://openai.com/index/preserving-human-understanding</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
 </item>
 <item>
 <title>澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻</title>
@@ -166,6 +150,22 @@
 <description>openrouter.ai</description>
 <category>多源热议</category>
 <pubDate>Mon, 14 Dec 2026 19:02:48 +0000</pubDate>
+</item>
+<item>
+<title>年轻观众对 AI 制作的内容兴趣正在减退</title>
+<link>https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content</link>
+<guid isPermaLink="true">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content</guid>
+<description>kidscreen.com</description>
+<category>多源热议</category>
+<pubDate>Mon, 14 Dec 2026 03:51:32 +0000</pubDate>
+</item>
+<item>
+<title>狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波</title>
+<link>https://www.aibase.com/news/32876</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32876</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Mon, 14 Dec 2026 07:13:01 +0000</pubDate>
 </item>
 </channel>
 </rss>
