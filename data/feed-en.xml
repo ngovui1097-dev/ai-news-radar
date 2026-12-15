@@ -5,8 +5,16 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 12:42:56 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 15:49:06 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
+<item>
+<title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+<link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
+<description>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
+</item>
 <item>
 <title>Meet Skydive</title>
 <link>https://openai.com/index/meet-skydive</link>
@@ -14,6 +22,54 @@
 <description>Meet Skydive (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Mon, 14 Dec 2026 19:34:36 +0000</pubDate>
+</item>
+<item>
+<title>How scientists really use AI, according to new data</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</guid>
+<description>How scientists really use AI, according to new data (Google AI Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Trigger Dependabot version updates with the REST API</title>
+<link>https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga</guid>
+<description>Trigger Dependabot version updates with the REST API (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 14:31:48 +0000</pubDate>
+</item>
+<item>
+<title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
+<link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
+<description>Building Robust and Domain-Adapted Tabular Foundation Models (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
+</item>
+<item>
+<title>3 things we learned from 60 million AI interactions</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026</guid>
+<description>3 things we learned from 60 million AI interactions (Google AI Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>AI use is accelerating. So is the gap between companies.</title>
+<link>https://openai.com/index/enterprise-ai-in-2027</link>
+<guid isPermaLink="true">https://openai.com/index/enterprise-ai-in-2027</guid>
+<description>AI use is accelerating. So is the gap between companies. (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+</item>
+<item>
+<title>npm to end direct publishing with bypass-2FA tokens</title>
+<link>https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</guid>
+<description>npm to end direct publishing with bypass-2FA tokens (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 20:10:38 +0000</pubDate>
 </item>
 <item>
 <title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
@@ -24,12 +80,12 @@
 <pubDate>Mon, 14 Dec 2026 21:49:44 +0000</pubDate>
 </item>
 <item>
-<title>npm to end direct publishing with bypass-2FA tokens</title>
-<link>https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</guid>
-<description>npm to end direct publishing with bypass-2FA tokens (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 20:10:38 +0000</pubDate>
+<title>腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%</title>
+<link>https://www.aibase.com/news/32910</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32910</guid>
+<description>腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60% (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 15 Dec 2026 10:15:01 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
@@ -48,10 +104,10 @@
 <pubDate>Mon, 14 Dec 2026 18:23:16 +0000</pubDate>
 </item>
 <item>
-<title>腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%</title>
-<link>https://www.aibase.com/news/32910</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32910</guid>
-<description>腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60% (AIbase)</description>
+<title>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒</title>
+<link>https://www.aibase.com/news/32912</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32912</guid>
+<description>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 15 Dec 2026 10:15:01 +0000</pubDate>
 </item>
@@ -70,14 +126,6 @@
 <description>Code scanning webhook for completed SARIF uploads (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Mon, 14 Dec 2026 18:03:52 +0000</pubDate>
-</item>
-<item>
-<title>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒</title>
-<link>https://www.aibase.com/news/32912</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32912</guid>
-<description>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 10:15:01 +0000</pubDate>
 </item>
 <item>
 <title>美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成</title>
@@ -104,68 +152,20 @@
 <pubDate>Tue, 15 Dec 2026 06:50:06 +0000</pubDate>
 </item>
 <item>
+<title>Jason AI 2.0 — A GTM team of nine specialists inside your AI agent</title>
+<link>https://www.producthunt.com/products/reply-io</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
+<description>A GTM team of nine specialists inside your AI agent (Product Hunt)</description>
+<category>Multi-source buzz</category>
+<pubDate>Tue, 15 Dec 2026 15:41:01 +0000</pubDate>
+</item>
+<item>
 <title>Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out</title>
 <link>https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out</link>
 <guid isPermaLink="true">https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out</guid>
 <description>Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out (TechCrunch AI)</description>
 <category>Worth watching</category>
 <pubDate>Tue, 15 Dec 2026 00:46:47 +0000</pubDate>
-</item>
-<item>
-<title>Jason AI 2.0 — A GTM team of nine specialists inside your AI agent</title>
-<link>https://www.producthunt.com/products/reply-io</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
-<description>A GTM team of nine specialists inside your AI agent (Product Hunt)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 12:13:04 +0000</pubDate>
-</item>
-<item>
-<title>字节跳动发布Seed3D3.0:新增多视图参考和部件级精修</title>
-<link>https://www.aibase.com/news/32908</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32908</guid>
-<description>字节跳动发布Seed3D3.0:新增多视图参考和部件级精修 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 06:50:06 +0000</pubDate>
-</item>
-<item>
-<title>openai/plugins — OpenAI Plugins</title>
-<link>https://github.com/openai/plugins</link>
-<guid isPermaLink="true">https://github.com/openai/plugins</guid>
-<description>OpenAI Plugins (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 15 Dec 2026 12:46:27 +0000</pubDate>
-</item>
-<item>
-<title>近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通</title>
-<link>https://www.aibase.com/news/32905</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32905</guid>
-<description>近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 06:50:06 +0000</pubDate>
-</item>
-<item>
-<title>Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster</title>
-<link>https://www.producthunt.com/products/openai</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
-<description>Speak or type and ChatGPT runs your Mac, 10x faster (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 15 Dec 2026 12:42:12 +0000</pubDate>
-</item>
-<item>
-<title>对 Alpöge–Anonymous–Claude Lean 证明的验证</title>
-<link>https://math.mit.edu/~drew/alpoge-anon-claude/index.html</link>
-<guid isPermaLink="true">https://math.mit.edu/~drew/alpoge-anon-claude/index.html</guid>
-<description>对 Alpöge–Anonymous–Claude Lean 证明的验证 (math.mit.edu)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 08:37:37 +0000</pubDate>
-</item>
-<item>
-<title>等着看 AI 将注意力转向人文和社会科学领域的论文</title>
-<link>https://twitter.com/paulg/status/2132515722815316160</link>
-<guid isPermaLink="true">https://twitter.com/paulg/status/2132515722815316160</guid>
-<description>等着看 AI 将注意力转向人文和社会科学领域的论文 (twitter.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 03:50:48 +0000</pubDate>
 </item>
 </channel>
 </rss>
