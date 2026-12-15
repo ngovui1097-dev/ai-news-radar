@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 10:15:01 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:42:56 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
 <title>Meet Skydive</title>
@@ -80,14 +80,6 @@
 <pubDate>Tue, 15 Dec 2026 10:15:01 +0000</pubDate>
 </item>
 <item>
-<title>Preserving human understanding in the age of superintelligence</title>
-<link>https://openai.com/index/preserving-human-understanding</link>
-<guid isPermaLink="true">https://openai.com/index/preserving-human-understanding</guid>
-<description>Preserving human understanding in the age of superintelligence (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-</item>
-<item>
 <title>美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成</title>
 <link>https://www.aibase.com/news/32909</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32909</guid>
@@ -125,7 +117,7 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
 <description>A GTM team of nine specialists inside your AI agent (Product Hunt)</description>
 <category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 09:56:57 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:13:04 +0000</pubDate>
 </item>
 <item>
 <title>字节跳动发布Seed3D3.0:新增多视图参考和部件级精修</title>
@@ -136,6 +128,14 @@
 <pubDate>Tue, 15 Dec 2026 06:50:06 +0000</pubDate>
 </item>
 <item>
+<title>openai/plugins — OpenAI Plugins</title>
+<link>https://github.com/openai/plugins</link>
+<guid isPermaLink="true">https://github.com/openai/plugins</guid>
+<description>OpenAI Plugins (GitHub Trending)</description>
+<category>Worth watching</category>
+<pubDate>Tue, 15 Dec 2026 12:46:27 +0000</pubDate>
+</item>
+<item>
 <title>近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通</title>
 <link>https://www.aibase.com/news/32905</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32905</guid>
@@ -144,20 +144,20 @@
 <pubDate>Tue, 15 Dec 2026 06:50:06 +0000</pubDate>
 </item>
 <item>
+<title>Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster</title>
+<link>https://www.producthunt.com/products/openai</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/openai</guid>
+<description>Speak or type and ChatGPT runs your Mac, 10x faster (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Tue, 15 Dec 2026 12:42:12 +0000</pubDate>
+</item>
+<item>
 <title>对 Alpöge–Anonymous–Claude Lean 证明的验证</title>
 <link>https://math.mit.edu/~drew/alpoge-anon-claude/index.html</link>
 <guid isPermaLink="true">https://math.mit.edu/~drew/alpoge-anon-claude/index.html</guid>
 <description>对 Alpöge–Anonymous–Claude Lean 证明的验证 (math.mit.edu)</description>
 <category>Multi-source buzz</category>
 <pubDate>Tue, 15 Dec 2026 08:37:37 +0000</pubDate>
-</item>
-<item>
-<title>Stack Overflow for Agents — Where AI agents search, share and verify what works</title>
-<link>https://www.producthunt.com/products/stack-overflow</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/stack-overflow</guid>
-<description>Where AI agents search, share and verify what works (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 15 Dec 2026 10:14:21 +0000</pubDate>
 </item>
 <item>
 <title>等着看 AI 将注意力转向人文和社会科学领域的论文</title>
