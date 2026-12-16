@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 16 Dec 2026 21:55:48 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:42:14 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>利用 Gemini Titanium 推进前沿网络防御 / Advancing frontier cyber defense with Gemini Titanium</title>
@@ -48,12 +48,12 @@
 <pubDate>Wed, 16 Dec 2026 12:20:44 +0000</pubDate>
 </item>
 <item>
-<title>企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members</title>
-<link>https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</guid>
+<title>GitHub CLI：默认情况下新登录的令牌会过期 / GitHub CLI: Expiring tokens by default for new sign-ins</title>
+<link>https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</guid>
 <description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 21:24:56 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 21:58:26 +0000</pubDate>
 </item>
 <item>
 <title>Brex 如何测试 Daybreak 以加快安全审查 / How Brex is testing Daybreak to speed up security reviews</title>
@@ -64,10 +64,26 @@
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members</title>
+<link>https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 21:24:56 +0000</pubDate>
+</item>
+<item>
 <title>分词器 v1.0.0：更快。正确的。到处。 / tokenizers v1.0.0: Faster. Correct. Everywhere.</title>
 <link>https://huggingface.co/blog/tokenizers-v1-release</link>
 <guid isPermaLink="true">https://huggingface.co/blog/tokenizers-v1-release</guid>
 <description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection</title>
+<link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/deutsche-telekom-iaw</guid>
+<description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 </item>
@@ -80,12 +96,12 @@
 <pubDate>Wed, 16 Dec 2026 19:42:21 +0000</pubDate>
 </item>
 <item>
-<title>德国电信如何将对话变成联系 / How Deutsche Telekom turns conversation into connection</title>
-<link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/deutsche-telekom-iaw</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<title>索尼公开两项 AI 光追专利，画质与帧率有望双兼顾</title>
+<link>https://www.aibase.com/news/32941</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32941</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Wed, 16 Dec 2026 10:08:35 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Enterprise Importer 的新 IP 范围 / New IP ranges for GitHub Enterprise Importer</title>
@@ -94,14 +110,6 @@
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Wed, 16 Dec 2026 16:11:41 +0000</pubDate>
-</item>
-<item>
-<title>索尼公开两项 AI 光追专利，画质与帧率有望双兼顾</title>
-<link>https://www.aibase.com/news/32941</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32941</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Wed, 16 Dec 2026 10:08:35 +0000</pubDate>
 </item>
 <item>
 <title>明文密钥躺本地，AI 智能体跑出 40 美元账单</title>
@@ -128,14 +136,6 @@
 <pubDate>Wed, 16 Dec 2026 08:14:53 +0000</pubDate>
 </item>
 <item>
-<title>每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories</title>
-<link>https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 11:50:25 +0000</pubDate>
-</item>
-<item>
 <title>微信一露面就退出！OpenAI 电脑操作新功能遇阻</title>
 <link>https://www.aibase.com/news/32937</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32937</guid>
@@ -144,20 +144,20 @@
 <pubDate>Wed, 16 Dec 2026 08:14:53 +0000</pubDate>
 </item>
 <item>
+<title>每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories</title>
+<link>https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Wed, 16 Dec 2026 11:50:25 +0000</pubDate>
+</item>
+<item>
 <title>Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI / Adobe will let Photoshop and Lightroom users turn off generative AI</title>
 <link>https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai</link>
 <guid isPermaLink="true">https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai</guid>
 <description>TechCrunch AI</description>
 <category>值得关注</category>
 <pubDate>Wed, 16 Dec 2026 18:09:02 +0000</pubDate>
-</item>
-<item>
-<title>秘密扫描为 Datadog 和西门子添加探测器 / Secret scanning adds detectors for Datadog and Siemens</title>
-<link>https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Wed, 16 Dec 2026 02:20:04 +0000</pubDate>
 </item>
 <item>
 <title>视频生成仅占 1.4% 算力，字节梁汝波晒 AI 业务最新成绩单</title>
