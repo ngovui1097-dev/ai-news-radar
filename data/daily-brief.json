@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:54:33.212139Z",
+  "generated_at": "2026-12-16T03:55:59.615603Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8483,
-      "importance": 0.8483,
-      "importance_score": 0.8483,
+      "score": 0.846,
+      "importance": 0.846,
+      "importance_score": 0.846,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.8795,
+        "recency": 0.8666,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8425,
-      "importance": 0.8425,
-      "importance_score": 0.8425,
+      "score": 0.8399,
+      "importance": 0.8399,
+      "importance_score": 0.8399,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9917,
+        "recency": 0.9772,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8303,
-      "importance": 0.8303,
-      "importance_score": 0.8303,
+      "score": 0.8279,
+      "importance": 0.8279,
+      "importance_score": 0.8279,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8793,
+        "recency": 0.8664,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -313,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8291,
-      "importance": 0.8291,
-      "importance_score": 0.8291,
+      "score": 0.8268,
+      "importance": 0.8268,
+      "importance_score": 0.8268,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.873,
+        "recency": 0.8601,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,7 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -400,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8258,
-      "importance": 0.8258,
-      "importance_score": 0.8258,
+      "score": 0.8235,
+      "importance": 0.8235,
+      "importance_score": 0.8235,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8542,
+        "recency": 0.8417,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,7 +435,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -487,15 +487,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8223,
-      "importance": 0.8223,
-      "importance_score": 0.8223,
+      "score": 0.82,
+      "importance": 0.82,
+      "importance_score": 0.82,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8796,
+        "recency": 0.8667,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,7 +522,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -574,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8422,
-      "importance": 0.8422,
-      "importance_score": 0.8422,
+      "score": 0.8396,
+      "importance": 0.8396,
+      "importance_score": 0.8396,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9899,
+        "recency": 0.9753,
         "story_heat": 0.0
       },
       "category": "official",
@@ -609,7 +609,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -661,15 +661,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8393,
-      "importance": 0.8393,
-      "importance_score": 0.8393,
+      "score": 0.8371,
+      "importance": 0.8371,
+      "importance_score": 0.8371,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8518,
+        "recency": 0.8393,
         "story_heat": 0.0
       },
       "category": "official",
@@ -696,7 +696,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -748,15 +748,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8303,
-      "importance": 0.8303,
-      "importance_score": 0.8303,
+      "score": 0.8279,
+      "importance": 0.8279,
+      "importance_score": 0.8279,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8793,
+        "recency": 0.8664,
         "story_heat": 0.0
       },
       "category": "official",
@@ -783,7 +783,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -835,15 +835,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8223,
-      "importance": 0.8223,
-      "importance_score": 0.8223,
+      "score": 0.8199,
+      "importance": 0.8199,
+      "importance_score": 0.8199,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8793,
+        "recency": 0.8664,
         "story_heat": 0.0
       },
       "category": "official",
@@ -870,7 +870,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -922,15 +922,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8128,
-      "importance": 0.8128,
-      "importance_score": 0.8128,
+      "score": 0.8108,
+      "importance": 0.8108,
+      "importance_score": 0.8108,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7825,
+        "recency": 0.771,
         "story_heat": 0.0
       },
       "category": "official",
@@ -957,7 +957,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -1009,15 +1009,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8397,
-      "importance": 0.8397,
-      "importance_score": 0.8397,
+      "score": 0.8372,
+      "importance": 0.8372,
+      "importance_score": 0.8372,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9315,
+        "recency": 0.9178,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1044,7 +1044,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -1096,15 +1096,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.832,
-      "importance": 0.832,
-      "importance_score": 0.832,
+      "score": 0.8298,
+      "importance": 0.8298,
+      "importance_score": 0.8298,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8447,
+        "recency": 0.8323,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1131,30 +1131,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
-      "story_id": "story_c60413f14762",
-      "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
-      "url": "https://www.aibase.com/news/32925",
-      "primary_url": "https://www.aibase.com/news/32925",
+      "story_id": "story_ba9ccf9ec005",
+      "title": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
+      "url": "https://www.aibase.com/news/32928",
+      "primary_url": "https://www.aibase.com/news/32928",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2e7e68d75250c3c6a7ec17e28cff374b1590c90c",
-          "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
-          "title_zh": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
+          "id": "84f8b1a51fd0ba5e01aafd2593270b081174274a",
+          "title": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
+          "title_zh": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
           "title_en": null,
-          "title_original": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
+          "title_original": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32925",
+          "url": "https://www.aibase.com/news/32928",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T02:54:33.212139Z",
+          "published_at": "2026-12-16T03:55:59.615603Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1165,18 +1165,18 @@
       ],
       "items": [
         {
-          "id": "2e7e68d75250c3c6a7ec17e28cff374b1590c90c",
-          "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
-          "title_zh": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
+          "id": "84f8b1a51fd0ba5e01aafd2593270b081174274a",
+          "title": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
+          "title_zh": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
           "title_en": null,
-          "title_original": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
+          "title_original": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32925",
+          "url": "https://www.aibase.com/news/32928",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T02:54:33.212139Z",
+          "published_at": "2026-12-16T03:55:59.615603Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1199,17 +1199,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T02:54:33.212139Z",
-      "latest_at": "2026-12-16T02:54:33.212139Z",
+      "earliest_at": "2026-12-16T03:55:59.615603Z",
+      "latest_at": "2026-12-16T03:55:59.615603Z",
       "primary_item": {
-        "id": "2e7e68d75250c3c6a7ec17e28cff374b1590c90c",
-        "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
-        "title_zh": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
+        "id": "84f8b1a51fd0ba5e01aafd2593270b081174274a",
+        "title": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
+        "title_zh": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
         "title_en": null,
-        "title_original": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
+        "title_original": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32925",
+        "url": "https://www.aibase.com/news/32928",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1217,7 +1217,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -1269,15 +1269,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8156,
-      "importance": 0.8156,
-      "importance_score": 0.8156,
+      "score": 0.8133,
+      "importance": 0.8133,
+      "importance_score": 0.8133,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.842,
+        "recency": 0.8296,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1304,7 +1304,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -1356,15 +1356,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.809,
-      "importance": 0.809,
-      "importance_score": 0.809,
+      "score": 0.807,
+      "importance": 0.807,
+      "importance_score": 0.807,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.761,
+        "recency": 0.7499,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1391,7 +1391,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -1443,15 +1443,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8385,
-      "importance": 0.8385,
-      "importance_score": 0.8385,
+      "score": 0.8361,
+      "importance": 0.8361,
+      "importance_score": 0.8361,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9251,
+        "recency": 0.9115,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1478,30 +1478,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
-      "story_id": "story_47fed604d87d",
-      "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-      "url": "https://www.aibase.com/news/32914",
-      "primary_url": "https://www.aibase.com/news/32914",
+      "story_id": "story_7752957a5927",
+      "title": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
+      "url": "https://www.aibase.com/news/32926",
+      "primary_url": "https://www.aibase.com/news/32926",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1ef246920bf534d79851cf1bc73f235bf43686fb",
-          "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-          "title_zh": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "id": "f8cacd217e67dabd7a8e38160aae44c45b9b4722",
+          "title": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
+          "title_zh": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
           "title_en": null,
-          "title_original": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "title_original": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32914",
+          "url": "https://www.aibase.com/news/32926",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T02:09:07.704298Z",
+          "published_at": "2026-12-16T03:55:59.615603Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1512,33 +1512,33 @@
       ],
       "items": [
         {
-          "id": "1ef246920bf534d79851cf1bc73f235bf43686fb",
-          "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-          "title_zh": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "id": "f8cacd217e67dabd7a8e38160aae44c45b9b4722",
+          "title": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
+          "title_zh": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
           "title_en": null,
-          "title_original": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+          "title_original": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32914",
+          "url": "https://www.aibase.com/news/32926",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-16T02:09:07.704298Z",
+          "published_at": "2026-12-16T03:55:59.615603Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7656,
-      "importance": 0.7656,
-      "importance_score": 0.7656,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9891,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1546,17 +1546,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T02:09:07.704298Z",
-      "latest_at": "2026-12-16T02:09:07.704298Z",
+      "earliest_at": "2026-12-16T03:55:59.615603Z",
+      "latest_at": "2026-12-16T03:55:59.615603Z",
       "primary_item": {
-        "id": "1ef246920bf534d79851cf1bc73f235bf43686fb",
-        "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-        "title_zh": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+        "id": "f8cacd217e67dabd7a8e38160aae44c45b9b4722",
+        "title": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
+        "title_zh": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
         "title_en": null,
-        "title_original": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
+        "title_original": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32914",
+        "url": "https://www.aibase.com/news/32926",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1564,7 +1564,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -1616,15 +1616,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8134,
-      "importance": 0.8134,
-      "importance_score": 0.8134,
+      "score": 0.8112,
+      "importance": 0.8112,
+      "importance_score": 0.8112,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8299,
+        "recency": 0.8177,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1651,7 +1651,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     },
     {
@@ -1703,15 +1703,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8357,
-      "importance": 0.8357,
-      "importance_score": 0.8357,
+      "score": 0.8333,
+      "importance": 0.8333,
+      "importance_score": 0.8333,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.9,
-        "recency": 0.9205,
+        "recency": 0.907,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1738,7 +1738,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T02:58:35.570671Z"
+        "scored_at": "2026-12-16T03:59:54.779799Z"
       }
     }
   ]
