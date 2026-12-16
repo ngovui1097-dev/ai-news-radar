@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:18:48.286561Z",
+  "generated_at": "2026-12-16T10:12:24.512431Z",
   "date": "2026-12-16",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-16T09:15:05.208810Z"
+      "observed_at": "2026-12-16T10:08:35.107200Z"
     },
     {
-      "id": "project_f7b2b991c89c",
-      "project_name": "Solid Labs",
-      "url": "https://www.producthunt.com/products/solid-labs",
-      "summary": "AI creative engine for video ads",
+      "id": "project_349d13dfc4eb",
+      "project_name": "AIDesigner Desktop",
+      "url": "https://www.producthunt.com/products/aidesigner",
+      "summary": "A design canvas your AI agents can work on",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「AI creative engine for video ads」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"AI creative engine for video ads\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-07T17:01:44Z",
-      "updated_at": "2026-12-16T09:17:21Z",
+      "recommend_reason_zh": "体验它主打的「A design canvas your AI agents can work on」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"A design canvas your AI agents can work on\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-10T02:28:01Z",
+      "updated_at": "2026-12-16T10:07:31Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-16T09:18:38.023044Z"
+      "observed_at": "2026-12-16T10:12:13.966374Z"
     },
     {
       "id": "project_8898dc1fb352",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-16T09:15:05.208810Z"
+      "observed_at": "2026-12-16T10:08:35.107200Z"
     },
     {
-      "id": "project_51382e33fdf9",
-      "project_name": "viewtower.ai",
-      "url": "https://www.producthunt.com/products/viewtower-ai",
-      "summary": "Manage and Sync AI Agent Skills across your team and agents.",
+      "id": "project_dbead8cb167b",
+      "project_name": "CapTable by Lovie",
+      "url": "https://www.producthunt.com/products/captable-by-lovie",
+      "summary": "Your cap table, MCP first. Built from the SAFEs you signed.",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Manage and Sync AI Agent Skills across your team and agents」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Manage and Sync AI Agent Skills across your team and agents\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-14T16:13:36Z",
-      "updated_at": "2026-12-16T09:14:47Z",
+      "recommend_reason_zh": "体验它主打的「Your cap table, MCP first. Built from the SAFEs you signed」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Your cap table, MCP first. Built from the SAFEs you signed\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-12T20:06:03Z",
+      "updated_at": "2026-12-16T10:11:34Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-16T09:18:38.023044Z"
+      "observed_at": "2026-12-16T10:12:13.966374Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 4095,
+      "duration_ms": 269,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 158,
+      "duration_ms": 112,
       "error": null
     }
   ]
