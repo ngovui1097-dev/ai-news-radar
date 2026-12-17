@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:11:13.780205Z",
+  "generated_at": "2026-12-17T10:03:29.969891Z",
   "date": "2026-12-17",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-17T09:07:34.045069Z"
+      "observed_at": "2026-12-17T09:59:15.897926Z"
     },
     {
-      "id": "project_087d9dbf30f8",
-      "project_name": "Vocci",
-      "url": "https://www.producthunt.com/products/vocci",
-      "summary": "Turn conversations into tasks for Claude or Codex",
+      "id": "project_63996603403d",
+      "project_name": "Perfai Security for Replit Apps",
+      "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+      "summary": "1-Prompt Pentesting for Replit (and other vibe tools)",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Turn conversations into tasks for Claude or Codex」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Turn conversations into tasks for Claude or Codex\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-16T03:22:52Z",
-      "updated_at": "2026-12-17T09:10:09Z",
+      "recommend_reason_zh": "体验它主打的「1-Prompt Pentesting for Replit (and other vibe tools)」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"1-Prompt Pentesting for Replit (and other vibe tools)\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-10T17:02:46Z",
+      "updated_at": "2026-12-17T10:02:29Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-17T09:11:03.546442Z"
+      "observed_at": "2026-12-17T10:03:18.969118Z"
     },
     {
       "id": "project_8898dc1fb352",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-17T09:07:34.045069Z"
+      "observed_at": "2026-12-17T09:59:15.897926Z"
     },
     {
-      "id": "project_41c4a58ff990",
-      "project_name": "Gemini Decision 2",
-      "url": "https://www.producthunt.com/products/gemini-decision-2",
-      "summary": "Faster multimodal decisions, tied #1 on AA Decision Index",
+      "id": "project_f504cf01e8fb",
+      "project_name": "Aina Ring",
+      "url": "https://www.producthunt.com/products/dune-4",
+      "summary": "AI ring that knows what you need. Control apps, agents, Mac.",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Faster multimodal decisions, tied #1 on AA Decision Index」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Faster multimodal decisions, tied #1 on AA Decision Index\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-16T12:45:34Z",
-      "updated_at": "2026-12-17T09:01:45Z",
+      "recommend_reason_zh": "体验它主打的「AI ring that knows what you need. Control apps, agents, Mac」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"AI ring that knows what you need. Control apps, agents, Mac\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-16T07:36:15Z",
+      "updated_at": "2026-12-17T10:02:27Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-17T09:11:03.546442Z"
+      "observed_at": "2026-12-17T10:03:18.969118Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 12,
-      "duration_ms": 221,
+      "duration_ms": 150,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 104,
+      "duration_ms": 86,
       "error": null
     }
   ]
