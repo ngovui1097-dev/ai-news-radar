@@ -5,15 +5,15 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 21:53:17 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 23:40:55 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
 <item>
-<title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
-<description>Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face Blog)</description>
+<title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
+<description>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
 </item>
 <item>
 <title>List GitHub Code Quality findings with the GitHub MCP server</title>
@@ -40,12 +40,20 @@
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-<description>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face Blog)</description>
+<title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+<description>Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+</item>
+<item>
+<title>Codex CLI 0.179.0</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>Codex CLI 0.179.0 (OpenAI Codex Changelog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Customize GitHub Copilot in the cloud with dotfiles</title>
@@ -62,6 +70,14 @@
 <description>Introducing EmbeddingGemma for Biomedicine (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+<description>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
 </item>
 <item>
 <title>Rerun checks and manage reviews from pull request Overview</title>
@@ -88,14 +104,6 @@
 <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
-<link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
-<guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
-<description>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
 <title>Secret risk assessments now show enterprise public leaks</title>
 <link>https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</guid>
@@ -112,10 +120,10 @@
 <pubDate>Thu, 17 Dec 2026 09:07:34 +0000</pubDate>
 </item>
 <item>
-<title>SmolSwarm: learning to collaborate through self-distillation</title>
-<link>https://huggingface.co/blog/smolswarm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/smolswarm</guid>
-<description>SmolSwarm: learning to collaborate through self-distillation (Hugging Face Blog)</description>
+<title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+<link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+<guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
+<description>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness (Hugging Face Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
@@ -136,6 +144,14 @@
 <pubDate>Thu, 17 Dec 2026 08:15:26 +0000</pubDate>
 </item>
 <item>
+<title>SmolSwarm: learning to collaborate through self-distillation</title>
+<link>https://huggingface.co/blog/smolswarm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/smolswarm</guid>
+<description>SmolSwarm: learning to collaborate through self-distillation (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户</title>
 <link>https://www.aibase.com/news/32962</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32962</guid>
@@ -150,22 +166,6 @@
 <description>GitHub Copilot is now generally available in Xcode (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
-</item>
-<item>
-<title>HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深</title>
-<link>https://www.aibase.com/news/32958</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32958</guid>
-<description>HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Thu, 17 Dec 2026 07:15:44 +0000</pubDate>
-</item>
-<item>
-<title>Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶</title>
-<link>https://www.aibase.com/news/32959</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32959</guid>
-<description>Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Thu, 17 Dec 2026 07:15:44 +0000</pubDate>
 </item>
 </channel>
 </rss>
