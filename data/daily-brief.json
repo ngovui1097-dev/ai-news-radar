@@ -1,8 +1,443 @@
 {
-  "generated_at": "2026-12-17T11:49:22.101365Z",
+  "generated_at": "2026-12-17T14:56:04.838039Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_dd39ce7dde47",
+      "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "45767615b3c7134359bdba389bedb14324303132",
+          "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
+          "title_zh": "2026 年艺术家教给我们哪些创意工具",
+          "title_en": "What artists taught us about creative tools in 2026",
+          "title_original": "What artists taught us about creative tools in 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T14:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "45767615b3c7134359bdba389bedb14324303132",
+          "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
+          "title_zh": "2026 年艺术家教给我们哪些创意工具",
+          "title_en": "What artists taught us about creative tools in 2026",
+          "title_original": "What artists taught us about creative tools in 2026",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T14:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8416,
+      "importance": 0.8416,
+      "importance_score": 0.8416,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9866,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T14:00:00Z",
+      "latest_at": "2026-12-17T14:00:00Z",
+      "primary_item": {
+        "id": "45767615b3c7134359bdba389bedb14324303132",
+        "title": "2026 年艺术家教给我们哪些创意工具 / What artists taught us about creative tools in 2026",
+        "title_zh": "2026 年艺术家教给我们哪些创意工具",
+        "title_en": "What artists taught us about creative tools in 2026",
+        "title_original": "What artists taught us about creative tools in 2026",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-17T15:00:04.080580Z"
+      }
+    },
+    {
+      "story_id": "story_63214b8ee2bd",
+      "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
+          "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
+          "title_zh": "GitHub Copilot 现已在 Xcode 中全面可用",
+          "title_en": "GitHub Copilot is now generally available in Xcode",
+          "title_original": "GitHub Copilot is now generally available in Xcode",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T01:09:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
+          "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
+          "title_zh": "GitHub Copilot 现已在 Xcode 中全面可用",
+          "title_en": "GitHub Copilot is now generally available in Xcode",
+          "title_original": "GitHub Copilot is now generally available in Xcode",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T01:09:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8195,
+      "importance": 0.8195,
+      "importance_score": 0.8195,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8197,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T01:09:56Z",
+      "latest_at": "2026-12-17T01:09:56Z",
+      "primary_item": {
+        "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
+        "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
+        "title_zh": "GitHub Copilot 现已在 Xcode 中全面可用",
+        "title_en": "GitHub Copilot is now generally available in Xcode",
+        "title_original": "GitHub Copilot is now generally available in Xcode",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-17T15:00:04.080580Z"
+      }
+    },
+    {
+      "story_id": "story_ca49fb5feb6d",
+      "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "primary_url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "e838dce95e8a31a2f1467d901d77c429cbf0e916",
+          "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
+          "title_zh": "PerfectTed 正在让人工智能成为每个人的优势",
+          "title_en": "PerfectTed is making AI everyone’s advantage",
+          "title_original": "PerfectTed is making AI everyone’s advantage",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "e838dce95e8a31a2f1467d901d77c429cbf0e916",
+          "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
+          "title_zh": "PerfectTed 正在让人工智能成为每个人的优势",
+          "title_en": "PerfectTed is making AI everyone’s advantage",
+          "title_original": "PerfectTed is making AI everyone’s advantage",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8171,
+      "importance": 0.8171,
+      "importance_score": 0.8171,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.806,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T00:00:00Z",
+      "latest_at": "2026-12-17T00:00:00Z",
+      "primary_item": {
+        "id": "e838dce95e8a31a2f1467d901d77c429cbf0e916",
+        "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
+        "title_zh": "PerfectTed 正在让人工智能成为每个人的优势",
+        "title_en": "PerfectTed is making AI everyone’s advantage",
+        "title_original": "PerfectTed is making AI everyone’s advantage",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/business/customer-stories/perfectted",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-17T15:00:04.080580Z"
+      }
+    },
+    {
+      "story_id": "story_a183ecc637d2",
+      "title": "如何使用 evals 使 GitHub Copilot 更有效 / How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
+          "title": "如何使用 evals 使 GitHub Copilot 更有效 / How to use evals to make GitHub Copilot more effective",
+          "title_zh": "如何使用 evals 使 GitHub Copilot 更有效",
+          "title_en": "How to use evals to make GitHub Copilot more effective",
+          "title_original": "How to use evals to make GitHub Copilot more effective",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T17:31:44Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
+          "title": "如何使用 evals 使 GitHub Copilot 更有效 / How to use evals to make GitHub Copilot more effective",
+          "title_zh": "如何使用 evals 使 GitHub Copilot 更有效",
+          "title_en": "How to use evals to make GitHub Copilot more effective",
+          "title_original": "How to use evals to make GitHub Copilot more effective",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T17:31:44Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8101,
+      "importance": 0.8101,
+      "importance_score": 0.8101,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.94,
+        "recency": 0.7341,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T17:31:44Z",
+      "latest_at": "2026-12-16T17:31:44Z",
+      "primary_item": {
+        "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
+        "title": "如何使用 evals 使 GitHub Copilot 更有效 / How to use evals to make GitHub Copilot more effective",
+        "title_zh": "如何使用 evals 使 GitHub Copilot 更有效",
+        "title_en": "How to use evals to make GitHub Copilot more effective",
+        "title_original": "How to use evals to make GitHub Copilot more effective",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-17T15:00:04.080580Z"
+      }
+    },
+    {
+      "story_id": "story_09c1c8498662",
+      "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "primary_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+          "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T20:03:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+          "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T20:03:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8091,
+      "importance": 0.8091,
+      "importance_score": 0.8091,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7614,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T20:03:38Z",
+      "latest_at": "2026-12-16T20:03:38Z",
+      "primary_item": {
+        "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+        "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+        "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-17T15:00:04.080580Z"
+      }
+    },
     {
       "story_id": "story_fbe6f1e9b1c5",
       "title": "利用 Gemini Titanium 推进前沿网络防御 / Advancing frontier cyber defense with Gemini Titanium",
@@ -85,15 +520,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8322,
-      "importance": 0.8322,
-      "importance_score": 0.8322,
+      "score": 0.8263,
+      "importance": 0.8263,
+      "importance_score": 0.8263,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7511,
+        "recency": 0.7181,
         "story_heat": 0.25
       },
       "category": "official",
@@ -121,442 +556,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
-      }
-    },
-    {
-      "story_id": "story_63214b8ee2bd",
-      "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-          "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-          "title_zh": "GitHub Copilot 现已在 Xcode 中全面可用",
-          "title_en": "GitHub Copilot is now generally available in Xcode",
-          "title_original": "GitHub Copilot is now generally available in Xcode",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T01:09:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-          "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-          "title_zh": "GitHub Copilot 现已在 Xcode 中全面可用",
-          "title_en": "GitHub Copilot is now generally available in Xcode",
-          "title_original": "GitHub Copilot is now generally available in Xcode",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T01:09:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8263,
-      "importance": 0.8263,
-      "importance_score": 0.8263,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8574,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T01:09:56Z",
-      "latest_at": "2026-12-17T01:09:56Z",
-      "primary_item": {
-        "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-        "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-        "title_zh": "GitHub Copilot 现已在 Xcode 中全面可用",
-        "title_en": "GitHub Copilot is now generally available in Xcode",
-        "title_original": "GitHub Copilot is now generally available in Xcode",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
-      }
-    },
-    {
-      "story_id": "story_ca49fb5feb6d",
-      "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "primary_url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e838dce95e8a31a2f1467d901d77c429cbf0e916",
-          "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
-          "title_zh": "PerfectTed 正在让人工智能成为每个人的优势",
-          "title_en": "PerfectTed is making AI everyone’s advantage",
-          "title_original": "PerfectTed is making AI everyone’s advantage",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/perfectted",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "e838dce95e8a31a2f1467d901d77c429cbf0e916",
-          "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
-          "title_zh": "PerfectTed 正在让人工智能成为每个人的优势",
-          "title_en": "PerfectTed is making AI everyone’s advantage",
-          "title_original": "PerfectTed is making AI everyone’s advantage",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/perfectted",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8237,
-      "importance": 0.8237,
-      "importance_score": 0.8237,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8431,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T00:00:00Z",
-      "latest_at": "2026-12-17T00:00:00Z",
-      "primary_item": {
-        "id": "e838dce95e8a31a2f1467d901d77c429cbf0e916",
-        "title": "PerfectTed 正在让人工智能成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
-        "title_zh": "PerfectTed 正在让人工智能成为每个人的优势",
-        "title_en": "PerfectTed is making AI everyone’s advantage",
-        "title_original": "PerfectTed is making AI everyone’s advantage",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/perfectted",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
-      }
-    },
-    {
-      "story_id": "story_a183ecc637d2",
-      "title": "如何使用 evals 使 GitHub Copilot 更有效 / How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
-          "title": "如何使用 evals 使 GitHub Copilot 更有效 / How to use evals to make GitHub Copilot more effective",
-          "title_zh": "如何使用 evals 使 GitHub Copilot 更有效",
-          "title_en": "How to use evals to make GitHub Copilot more effective",
-          "title_original": "How to use evals to make GitHub Copilot more effective",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T17:31:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
-          "title": "如何使用 evals 使 GitHub Copilot 更有效 / How to use evals to make GitHub Copilot more effective",
-          "title_zh": "如何使用 evals 使 GitHub Copilot 更有效",
-          "title_en": "How to use evals to make GitHub Copilot more effective",
-          "title_original": "How to use evals to make GitHub Copilot more effective",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T17:31:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8162,
-      "importance": 0.8162,
-      "importance_score": 0.8162,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.7678,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T17:31:44Z",
-      "latest_at": "2026-12-16T17:31:44Z",
-      "primary_item": {
-        "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
-        "title": "如何使用 evals 使 GitHub Copilot 更有效 / How to use evals to make GitHub Copilot more effective",
-        "title_zh": "如何使用 evals 使 GitHub Copilot 更有效",
-        "title_en": "How to use evals to make GitHub Copilot more effective",
-        "title_original": "How to use evals to make GitHub Copilot more effective",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
-      }
-    },
-    {
-      "story_id": "story_09c1c8498662",
-      "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "primary_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
-          "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
-          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T20:03:38Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
-          "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
-          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T20:03:38Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8154,
-      "importance": 0.8154,
-      "importance_score": 0.8154,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7964,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T20:03:38Z",
-      "latest_at": "2026-12-16T20:03:38Z",
-      "primary_item": {
-        "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
-        "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
-        "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
-      }
-    },
-    {
-      "story_id": "story_e32ec6451873",
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "primary_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "55e68bd3307ce8a48bdc680821c9c593f763c9eb",
-          "title": "Hugging Face Memo Series",
-          "title_zh": null,
-          "title_en": "Hugging Face Memo Series",
-          "title_original": "Hugging Face Memo Series",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T12:20:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "55e68bd3307ce8a48bdc680821c9c593f763c9eb",
-          "title": "Hugging Face Memo Series",
-          "title_zh": null,
-          "title_en": "Hugging Face Memo Series",
-          "title_original": "Hugging Face Memo Series",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T12:20:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8082,
-      "importance": 0.8082,
-      "importance_score": 0.8082,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7125,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T12:20:44Z",
-      "latest_at": "2026-12-16T12:20:44Z",
-      "primary_item": {
-        "id": "55e68bd3307ce8a48bdc680821c9c593f763c9eb",
-        "title": "Hugging Face Memo Series",
-        "title_zh": null,
-        "title_en": "Hugging Face Memo Series",
-        "title_original": "Hugging Face Memo Series",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -608,15 +608,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8168,
-      "importance": 0.8168,
-      "importance_score": 0.8168,
+      "score": 0.8108,
+      "importance": 0.8108,
+      "importance_score": 0.8108,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7602,
+        "recency": 0.7268,
         "story_heat": 0.0
       },
       "category": "official",
@@ -643,7 +643,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -695,15 +695,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7607,
-      "importance": 0.7607,
-      "importance_score": 0.7607,
+      "score": 0.7531,
+      "importance": 0.7531,
+      "importance_score": 0.7531,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9618,
+        "recency": 0.9195,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -729,7 +729,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -781,15 +781,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8114,
-      "importance": 0.8114,
-      "importance_score": 0.8114,
+      "score": 0.8049,
+      "importance": 0.8049,
+      "importance_score": 0.8049,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8187,
+        "recency": 0.7828,
         "story_heat": 0.0
       },
       "category": "official",
@@ -816,7 +816,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -868,15 +868,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7586,
-      "importance": 0.7586,
-      "importance_score": 0.7586,
+      "score": 0.7511,
+      "importance": 0.7511,
+      "importance_score": 0.7511,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9498,
+        "recency": 0.9081,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -902,7 +902,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -954,15 +954,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8102,
-      "importance": 0.8102,
-      "importance_score": 0.8102,
+      "score": 0.8038,
+      "importance": 0.8038,
+      "importance_score": 0.8038,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8122,
+        "recency": 0.7765,
         "story_heat": 0.0
       },
       "category": "official",
@@ -989,7 +989,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -1041,15 +1041,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7586,
-      "importance": 0.7586,
-      "importance_score": 0.7586,
+      "score": 0.7511,
+      "importance": 0.7511,
+      "importance_score": 0.7511,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9498,
+        "recency": 0.9081,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1075,7 +1075,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -1127,15 +1127,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8066,
-      "importance": 0.8066,
-      "importance_score": 0.8066,
+      "score": 0.8004,
+      "importance": 0.8004,
+      "importance_score": 0.8004,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7924,
+        "recency": 0.7575,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1162,7 +1162,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -1214,21 +1214,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7561,
-      "importance": 0.7561,
-      "importance_score": 0.7561,
+      "score": 0.7487,
+      "importance": 0.7487,
+      "importance_score": 0.7487,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9363,
+        "recency": 0.8951,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T07:15:44.865584Z",
       "latest_at": "2026-12-17T07:15:44.865584Z",
@@ -1248,7 +1247,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -1300,15 +1299,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7996,
-      "importance": 0.7996,
-      "importance_score": 0.7996,
+      "score": 0.7936,
+      "importance": 0.7936,
+      "importance_score": 0.7936,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7532,
+        "recency": 0.7201,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1335,7 +1334,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -1387,21 +1386,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7561,
-      "importance": 0.7561,
-      "importance_score": 0.7561,
+      "score": 0.7487,
+      "importance": 0.7487,
+      "importance_score": 0.7487,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9363,
+        "recency": 0.8951,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T07:15:44.865584Z",
       "latest_at": "2026-12-17T07:15:44.865584Z",
@@ -1421,94 +1419,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
-      }
-    },
-    {
-      "story_id": "story_9531dc68afab",
-      "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
-      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "53356fe7bb2aa55931b47edadb6b005e5af22331",
-          "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
-          "title_zh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
-          "title_en": "Download GitHub Enterprise Server licenses with the REST API",
-          "title_original": "Download GitHub Enterprise Server licenses with the REST API",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T14:49:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "53356fe7bb2aa55931b47edadb6b005e5af22331",
-          "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
-          "title_zh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
-          "title_en": "Download GitHub Enterprise Server licenses with the REST API",
-          "title_original": "Download GitHub Enterprise Server licenses with the REST API",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T14:49:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7969,
-      "importance": 0.7969,
-      "importance_score": 0.7969,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7385,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T14:49:35Z",
-      "latest_at": "2026-12-16T14:49:35Z",
-      "primary_item": {
-        "id": "53356fe7bb2aa55931b47edadb6b005e5af22331",
-        "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
-        "title_zh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
-        "title_en": "Download GitHub Enterprise Server licenses with the REST API",
-        "title_original": "Download GitHub Enterprise Server licenses with the REST API",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -1560,21 +1471,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7561,
-      "importance": 0.7561,
-      "importance_score": 0.7561,
+      "score": 0.7487,
+      "importance": 0.7487,
+      "importance_score": 0.7487,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9363,
+        "recency": 0.8951,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-17T07:15:44.865584Z",
       "latest_at": "2026-12-17T07:15:44.865584Z",
@@ -1594,125 +1504,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
-      "story_id": "story_4f0e82e4910f",
-      "title": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI / Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-      "primary_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-      "source": "TechCrunch AI",
-      "source_name": "Curated Media",
+      "story_id": "story_4df10cc3647d",
+      "title": "Clueso AI — 通过聊天编辑任何视频 / Clueso AI — Edit any video by chatting",
+      "url": "https://www.producthunt.com/products/clueso",
+      "primary_url": "https://www.producthunt.com/products/clueso",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "0efd16ed58dd95d7414e539f0d9bc97fc66e18cb",
-          "title": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI / Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "title_zh": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI",
-          "title_en": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "title_original": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "summary": null,
+          "id": "9eb109eb919ccb7e9fc28895da5ae2110eacaf29",
+          "title": "Clueso AI — 通过聊天编辑任何视频 / Clueso AI — Edit any video by chatting",
+          "title_zh": "Clueso AI — 通过聊天编辑任何视频",
+          "title_en": "Clueso AI — Edit any video by chatting",
+          "title_original": "Clueso AI — Edit any video by chatting",
+          "summary": "Edit any video by chatting",
           "recommend_reason_zh": null,
-          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-          "source": "TechCrunch AI",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-16T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
+          "url": "https://www.producthunt.com/products/clueso",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-16T14:23:43Z",
+          "updated_at": "2026-12-17T14:58:33Z",
+          "recency_basis": "updated_at"
         },
         {
-          "id": "5b13200a4869b712f63338e0ab507caea22c0129",
-          "title": "Adobe 让 Photoshop 和 Lightroom 用户关闭所有生成式 AI / Adobe lets Photoshop and Lightroom users switch off all generative AI",
-          "title_zh": "Adobe 让 Photoshop 和 Lightroom 用户关闭所有生成式 AI",
-          "title_en": "Adobe lets Photoshop and Lightroom users switch off all generative AI",
-          "title_original": "Adobe lets Photoshop and Lightroom users switch off all generative AI",
+          "id": "aee94d16d8ca7aac3daa064389504ad86b20affd",
+          "title": "Clueso AI",
+          "title_zh": null,
+          "title_en": "Clueso AI",
+          "title_original": "Clueso AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting",
-          "source": "The Next Web",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-16T18:09:02Z",
+          "url": "https://www.producthunt.com/products/clueso",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-17T14:59:39.897000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 2,
       "source_names": [
-        "TechCrunch AI",
-        "The Next Web"
+        "Product Hunt",
+        "producthunt"
       ],
       "items": [
         {
-          "id": "0efd16ed58dd95d7414e539f0d9bc97fc66e18cb",
-          "title": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI / Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "title_zh": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI",
-          "title_en": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "title_original": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "summary": null,
+          "id": "9eb109eb919ccb7e9fc28895da5ae2110eacaf29",
+          "title": "Clueso AI — 通过聊天编辑任何视频 / Clueso AI — Edit any video by chatting",
+          "title_zh": "Clueso AI — 通过聊天编辑任何视频",
+          "title_en": "Clueso AI — Edit any video by chatting",
+          "title_original": "Clueso AI — Edit any video by chatting",
+          "summary": "Edit any video by chatting",
           "recommend_reason_zh": null,
-          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-          "source": "TechCrunch AI",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-16T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
+          "url": "https://www.producthunt.com/products/clueso",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-16T14:23:43Z",
+          "updated_at": "2026-12-17T14:58:33Z",
+          "recency_basis": "updated_at"
         },
         {
-          "id": "5b13200a4869b712f63338e0ab507caea22c0129",
-          "title": "Adobe 让 Photoshop 和 Lightroom 用户关闭所有生成式 AI / Adobe lets Photoshop and Lightroom users switch off all generative AI",
-          "title_zh": "Adobe 让 Photoshop 和 Lightroom 用户关闭所有生成式 AI",
-          "title_en": "Adobe lets Photoshop and Lightroom users switch off all generative AI",
-          "title_original": "Adobe lets Photoshop and Lightroom users switch off all generative AI",
+          "id": "aee94d16d8ca7aac3daa064389504ad86b20affd",
+          "title": "Clueso AI",
+          "title_zh": null,
+          "title_en": "Clueso AI",
+          "title_original": "Clueso AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting",
-          "source": "The Next Web",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-16T18:09:02Z",
+          "url": "https://www.producthunt.com/products/clueso",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-17T14:59:39.897000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6001,
-      "importance": 0.6001,
-      "importance_score": 0.6001,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.5472,
-        "source_tier": 0.58,
-        "ai_relevance": 0.76,
-        "recency": 0.7297,
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-16T14:00:00Z",
-      "latest_at": "2026-12-16T18:09:02Z",
+      "earliest_at": "2026-12-17T14:58:33Z",
+      "latest_at": "2026-12-17T14:59:39.897000Z",
       "primary_item": {
-        "id": "0efd16ed58dd95d7414e539f0d9bc97fc66e18cb",
-        "title": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI / Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "title_zh": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI",
-        "title_en": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "title_original": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "summary": null,
+        "id": "9eb109eb919ccb7e9fc28895da5ae2110eacaf29",
+        "title": "Clueso AI — 通过聊天编辑任何视频 / Clueso AI — Edit any video by chatting",
+        "title_zh": "Clueso AI — 通过聊天编辑任何视频",
+        "title_en": "Clueso AI — Edit any video by chatting",
+        "title_original": "Clueso AI — Edit any video by chatting",
+        "summary": "Edit any video by chatting",
         "recommend_reason_zh": null,
-        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-        "source": "TechCrunch AI",
-        "source_name": "Curated Media"
+        "url": "https://www.producthunt.com/products/clueso",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     },
     {
@@ -1797,15 +1707,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5863,
+      "importance": 0.5863,
+      "importance_score": 0.5863,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9561,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1830,7 +1740,92 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-17T11:53:20.864199Z"
+        "scored_at": "2026-12-17T15:00:04.080580Z"
+      }
+    },
+    {
+      "story_id": "story_62aa5737846d",
+      "title": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+      "url": "https://www.aibase.com/news/32957",
+      "primary_url": "https://www.aibase.com/news/32957",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "62cf4149db8e6a02bea4a56f65b68c00ff22d09a",
+          "title": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+          "title_zh": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+          "title_en": null,
+          "title_original": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32957",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-17T07:15:44.865584Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "62cf4149db8e6a02bea4a56f65b68c00ff22d09a",
+          "title": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+          "title_zh": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+          "title_en": null,
+          "title_original": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32957",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-17T07:15:44.865584Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7487,
+      "importance": 0.7487,
+      "importance_score": 0.7487,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8951,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-17T07:15:44.865584Z",
+      "latest_at": "2026-12-17T07:15:44.865584Z",
+      "primary_item": {
+        "id": "62cf4149db8e6a02bea4a56f65b68c00ff22d09a",
+        "title": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+        "title_zh": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+        "title_en": null,
+        "title_original": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32957",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-17T15:00:04.080580Z"
       }
     }
   ]
